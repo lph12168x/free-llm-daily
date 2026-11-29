@@ -6,6 +6,13 @@
 
 每天自动搜集并整理可免费使用的国内外大模型信息，生成精美 HTML 报告。
 
+## 📰 今日摘要（2026-11-29）
+
+> 🏆 **UnoRouter 大洗牌**：第三方路由 UnoRouter 今日目录 9 上 5 下，**Grok 4.7**（AA **46.4**、50 万上下文、`grok-4.7:free`）昨日下线、今日以新模型回归即登顶免费榜；Solar Pro4（AA 28.2）、Qwen 3.7 Flash、Hy4flash 等独家上架，GPT 5.4 / Gemini 3 Pro / Grok 4.1 / Claude Haiku 4.5 整款下线。全网在线免费模型 224（+4）/ 端点 298（+5）。注：UnoRouter 为第三方聚合路由，评分来自其目录、非厂商官方直供。
+> 📊 **三池清点**：OpenRouter 476→475（仅 −`moonshotai/kimi-k2` 付费退场），零价 13 / `:free` 10 持平，**免费池连续第 2 期零进出**；现役 10 款 `:free`：Nemotron 3 Ultra / 3.5 Lightning / 3.5 Super VL / 3 Nano Omni、Gemma 4 31B/26B-A4B、ERNIE-5.5-Flash-Preview、Particle-1、Flint v1.0、LFM3-1.7B，另 3 款零价无后缀（Lyria 3 Pro/Clip、Free Models Router）。Zen 110 / 免费席 11、Nous 410 / `:free` 3 均零变动。freellm.net **516+ / 31 家 / 234 verified**（11/29 更新），G4 Hydrogen 92 榜首。
+> 💰 **OR 价格线 10 笔、涨多跌少**：`deepseek-v4-pro` 输入 $0.35→**$0.89**（+154%，昨日降幅一日回吐）、`gpt-oss-20b` 输入/输出 +150%/+131%、`glm-5.2` 输入 −99%/输出 +181%（疑路由切换）；下调 `qwen3.5-9b` −12%、`~kimi-latest` 输入 −20%。智谱 `GLM-4.7-Flash`、讯飞 Spark Lite（永久免费）、美团 LongCat（每日 5000 万）等国内免费额度在服。
+> ⚠️ 前瞻：**今日 AutoClaw M11W4 23:59 清零**、ZCode 周末包更正为 3 亿（11/30 09:00 清零）；**11/30 关闸高峰**（Antigravity 三模型移除/Hy4 五折限免/七牛 conatus/百炼/火山 Seedream/ZCode）；12/1 Carbon/Argon 翻倍 $4/$20、12/8 SWE-2.1、12/9 无问码清零、12/31 Zen Flash 5 折 + TokenHub。
+
 ## 📰 今日摘要（2026-11-28）
 
 > 📉 **免费池多期零进出终结**：蚂蚁数科 DTMaaS 公告 `ling-3.2-flash`（560B/25B 原生多模态、1M）北京时间**今日 11/28 10:00 结束免费期**，转原价输入 ¥2 / 输出 ¥6 每百万 token。OpenRouter 同步撤 `inclusionai/ling-3.2-flash:free`、同刻上架付费版（$0.30/$0.90）——OR 总数 477→476、零价 14→13、`:free` 11→10，连续多期零进出的免费池首次回撤。现役 10 款 `:free`：Nemotron 3 Ultra / 3.5 Lightning / 3.5 Super VL / 3 Nano Omni、Gemma 4 31B/26B-A4B、ERNIE-5.5-Flash-Preview、Particle-1、Flint v1.0、LFM3-1.7B。
