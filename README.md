@@ -6,6 +6,14 @@
 
 每天自动搜集并整理可免费使用的国内外大模型信息，生成精美 HTML 报告。
 
+## 📰 今日摘要（2026-11-30）
+
+> 🚨 **11/30 关闸高峰**：Google **Antigravity** 官方 models 文档标注今日移出 `Claude Opus 4.6` / `Sonnet 4.6`、`GPT-OSS-120b` 等第三方模型，免费/AI Plus 档进一步向 Gemini 4 系收缩（部分来源称仅剩 `Gemini 4 Hydrogen`、另一来源称剩 `3.8 Flash`，以官方页面为准）。今晚 **23:59** 同批关窗：Devin SWE-2（Flash 延至 12/4）、腾讯 Hy4 flash 客户端限免（TokenHub 五折 12:00 已结束）、Fish Audio S2.1 Pro、HeyGen Voice Turbo、Fireworks Muse Glimmer 30B、火山 Seedream 450 张、百炼双 11、千帆 20 元新人券。
+> 🔓 **七牛 conatus 官方辟谣**：多家汇总站误传今日截止，官方活动页 11/29 已把结束日从 11/30 延长到 **12/31 23:59**——实名每日 **1 亿 Token**、充值 >100 元升 10 亿，模型 `qiniu/conatus-free`（1M/128K）。**新增量大免费**：电信星辰 **Xing4.1-Preview**（285B 总参 / 17B 激活、1M、SuperCLUE 智能体 96.2 排第三）在硅基流动免费至 **12/15**，12/16–20 转 2 折，主打 Agent / Coding、需实名。
+> 📊 **三池清点**：OpenRouter 475→474（仅 −`nvidia/nemotron-3.5-content-safety` 付费），零价 13 / `:free` 10 持平，**免费池连续第 3 期零进出**；现役 10 款 `:free`：Nemotron 3 Ultra / 3.5 Lightning / 3.5 Super VL / 3 Nano Omni、Gemma 4 31B/26B-A4B、ERNIE-5.5-Flash-Preview、Particle-1、Flint v1.0、LFM3-1.7B，另 3 款零价无后缀。Zen 110 / 免费席 11、Nous 410 / `:free` 3 均零变动。freellm.net **516+ / 31 家 / 234 verified**，G4 Hydrogen 92 榜首。
+> 💰 **OR 价格线 7 笔**：`glm-5.3-flash` 双降 30%/32%、`glm-4.7` 双降 33%/20%、`nemotron-3-ultra` 双降 17%/10%；反向 `~deepseek-v4-flash-latest` 输出 +99%、`qwen3.5-9b` 双涨 13%/14%。智谱 GLM-4.7-Flash、Groq（GPT-OSS 120B/20B、Qwen3.8-27B）、Cloudflare Workers AI、移动云 MoMA 等国内/海外长期免费在服。
+> ⚠️ 前瞻：12/1 Carbon/Argon 翻倍 $4/$20 + Gemini 2.5 系自动转新版 · 12/4 SWE-2 Flash · 12/7 火山 glm-5.4 到期 · 12/8 Kimi 科研首批 · 12/15 星辰 Xing4.1 收口 · 12/31 七牛 conatus + Zen Flash 5 折 + TokenHub。
+
 ## 📰 今日摘要（2026-11-29）
 
 > 🏆 **UnoRouter 大洗牌**：第三方路由 UnoRouter 今日目录 9 上 5 下，**Grok 4.7**（AA **46.4**、50 万上下文、`grok-4.7:free`）昨日下线、今日以新模型回归即登顶免费榜；Solar Pro4（AA 28.2）、Qwen 3.7 Flash、Hy4flash 等独家上架，GPT 5.4 / Gemini 3 Pro / Grok 4.1 / Claude Haiku 4.5 整款下线。全网在线免费模型 224（+4）/ 端点 298（+5）。注：UnoRouter 为第三方聚合路由，评分来自其目录、非厂商官方直供。
