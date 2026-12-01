@@ -6,6 +6,15 @@
 
 每天自动搜集并整理可免费使用的国内外大模型信息，生成精美 HTML 报告。
 
+## 📰 今日摘要（2026-12-01）
+
+> 🆕 **阶跃星辰 Step 5 今日正式发布**：稀疏 MoE（**600B 总参 / 27B 激活、1M 上下文、64K 输出**），AA 综合智能 **40 分**、万亿参数以下模型第一；较 Preview 输出 Token 总量 −38% / 单任务 −53%、API 成本 −36%，Terminal-Bench 4.1 达 44.4%。今日起在阶跃开放平台、阿里云百炼、**Command Code、Nous、OpenRouter、OpenCode**、腾讯云 Token Hub、TRAE、WorkBuddy 等 12 处开放。定价 **$1 / $2.70**（缓存 $0.10）非免费，但以「同价更强 + 更省 Token」成为本期量大赛道焦点。
+> 💰 **Gemini 4 翻倍今日生效 + 关窗**：Google **Carbon / Argon** 推广价到期，官方定价页升至 **$4/$20**（缓存 $0.20，翻倍），Neon $3/$15、Hydrogen $1.50/$7.50 不变；**免费档仍不含 Carbon/Argon/Neon**，Hydrogen 与 Flash 系免费。注意 **OR 接口仍标旧价 $2/$10**，以官方页为准。同日 Gemini 2.5 Pro/Flash 自动改路由至 3.8 Flash / 3.5 Flash-Lite；Claude `Sonnet 4.5` 退役（OR 已撤 `:batch`）、Opus 4.8 fast 模式移除。腾讯 `hy4-flash:free` 今日从 Nous 撤下，OR 侧 hy4-flash 价格翻倍至 $0.07/$0.281。
+> 📊 **三池清点**：OpenRouter 474→472（新增 `stepfun/step-5`、`ling-3.2-air` 及 4 个 `~latest` 别名，撤 Sonnet 4.5 batch / nex 三款 / moondream3 两款等 8 款付费），零价 13 / `:free` 10 持平，**免费池连续第 4 期零进出**；现役 10 款 `:free`：Nemotron 3 Ultra / 3.5 Lightning / 3.5 Super VL / 3 Nano Omni、Gemma 4 31B/26B-A4B、ERNIE-5.5-Flash-Preview、Particle-1、Flint、LFM3-1.7B，另 3 款零价无后缀。Zen 110→109（撤 `kimi-k2.7-code`）/ 免费席 11 持平；Nous 410→411 / `:free` 3→2（撤 hy4-flash，剩 step-3.7-flash / solar-mini4）。freellm.net **516+ / 31 家 / 234 verified**，G4 Hydrogen 92 榜首。
+> 💰 **OR 价格线 14 笔**：`glm-5.3-flash` 双降 66%/76%、`v4.1-flash-1017` 双降 87%/67%；反向 `gpt-oss-20b` 输入 +127%、`hy4-flash` 翻倍、`gemma-3-27b` 输出 +181%。llmlatency 12/1：42 家 API 中 7 家永久免费层（OR / Cohere / Novita / Groq / Gemini / Z.AI / 商汤 SenseNova），OR TTFB 68ms 最快。
+> 🔓 **国内量大在服**：七牛 `conatus-free` 延至 12/31（实名每日 1 亿、充值 >100 升 10 亿）；商汤 **SenseNova Token Plan** 公测全免（每模型 1500 次/5h、每周 120 万积分、60 RPM）；智谱 GLM-4.7/4.5/4.6V-Flash 免费、Groq（GPT-OSS、Qwen3.8-27B）、硅基流动星辰 Xing4.1 免费至 12/15、移动云 MoMA 2500 万至 12/31。
+> ⚠️ 前瞻：12/4 SWE-2 Flash 免费截止 · 12/7 火山 glm-5.4 到期 · 12/8 Kimi 科研首批 · 12/15 星辰 Xing4.1 收口 · 12/31 七牛 conatus + Zen Flash 5 折 + TokenHub。
+
 ## 📰 今日摘要（2026-11-30）
 
 > 🚨 **11/30 关闸高峰**：Google **Antigravity** 官方 models 文档标注今日移出 `Claude Opus 4.6` / `Sonnet 4.6`、`GPT-OSS-120b` 等第三方模型，免费/AI Plus 档进一步向 Gemini 4 系收缩（部分来源称仅剩 `Gemini 4 Hydrogen`、另一来源称剩 `3.8 Flash`，以官方页面为准）。今晚 **23:59** 同批关窗：Devin SWE-2（Flash 延至 12/4）、腾讯 Hy4 flash 客户端限免（TokenHub 五折 12:00 已结束）、Fish Audio S2.1 Pro、HeyGen Voice Turbo、Fireworks Muse Glimmer 30B、火山 Seedream 450 张、百炼双 11、千帆 20 元新人券。
