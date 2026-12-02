@@ -6,6 +6,14 @@
 
 每天自动搜集并整理可免费使用的国内外大模型信息，生成精美 HTML 报告。
 
+## 📰 今日摘要（2026-12-02）
+
+> 🛠️ **OR 免费池换血，新增专精工具调用的免费模型**：连续 4 期零进出后，OpenRouter 新增 <code>scaledown/toolcall:free</code>——**约束解码模型（CDM）**，只在给定工具内选函数、填参数，**从不生成普通文本**；**1M 上下文 / 900K 输出**、纯文本、零价；BFCL v3 单工具 93% / 多工具 91%、无效输出 0%、中位延迟 748ms。免费层 20 次/分、50 次/日（充值满 $10 升至 1000 次/日），每请求最多 64 工具、单次仅返回 1 个调用；同款在 Vercel AI Gateway / Kilo Code 亦免费。同期 <code>particle-ai/particle-1:free</code> 撤下。
+> 🆕 **亚马逊首款开源权重前沿模型 Ergo 1.0 上架**：AWS 于 re:Invent 发布，**1.1T 总参 / 55B 激活、1M 上下文 / 128K 输出**、MoE 256 专家，DeepSWE 74.2 / AutomationBench-AA 70.0，权重上 HF 可自部署、Bedrock Turbo 达 2200 tok/s；OR + Nous 同日上架，**$1/$3 付费**非免费。同日 <b>Gemini 4 Carbon/Argon 翻倍在 OR 接口落地</b>（$2/$10 → $4/$20，batch 同步翻倍，昨日滞后已修正）；GPT-5.6 Sol 系 +25%/+50%，<code>glm-5.3-flash</code> 限免价回吐 +321%/+513%；反向 <code>gpt-oss-120b</code> 输入 −40%、<code>qwen3.6-27b</code> 双降 22%/38%。
+> 📊 **三池清点**：OpenRouter 472→468（+toolcall:free +Ergo 付费，−particle-1:free / gemini-2.5 系 / ling-3.2-flash 等），零价 13 / <code>:free</code> 10；现役 10 款 <code>:free</code>：Toolcall / Nemotron 3 Ultra / 3.5 Lightning / 3.5 Super VL / 3 Nano Omni、Gemma 4 31B/26B-A4B、ERNIE-5.5-Flash-Preview、Flint、LFM3-1.7B，另 3 款零价无后缀。OpenCode Zen 109→108（撤 <code>beam-free</code>）/ 免费席 11→10；Nous 411→409 / <code>:free</code> 2（step-3.7-flash / solar-mini4）。freellm.net **516+ / 31 家 / 234 verified**，G4 Hydrogen 92 榜首。
+> 🔓 **量大在服**：智谱 <b>GLM-4.7-Flash 长期免费</b>（30B/3B 激活、200K，认准完整名而非 FlashX）；七牛 <code>conatus-free</code> 至 12/31（实名每日 1 亿、充值 >100 升 10 亿）；商汤 SenseNova Token Plan 公测全免；硅基流动 $200 试用（90 天）、星辰 Xing4.1 免费至 12/15；NVIDIA Build 免费 serverless 17 款（仅开发用途）；Command Code MOAT 会员免费无用量上限、70% 批发折扣。
+> ⚠️ 前瞻：12/4 SWE-2 Flash 免费截止 · 12/7 火山 glm-5.4 到期 · 12/8 Kimi 科研首批 · 12/15 星辰 Xing4.1 收口 · 12/31 七牛 conatus + Zen Flash 5 折 + TokenHub。
+
 ## 📰 今日摘要（2026-12-01）
 
 > 🆕 **阶跃星辰 Step 5 今日正式发布**：稀疏 MoE（**600B 总参 / 27B 激活、1M 上下文、64K 输出**），AA 综合智能 **40 分**、万亿参数以下模型第一；较 Preview 输出 Token 总量 −38% / 单任务 −53%、API 成本 −36%，Terminal-Bench 4.1 达 44.4%。今日起在阶跃开放平台、阿里云百炼、**Command Code、Nous、OpenRouter、OpenCode**、腾讯云 Token Hub、TRAE、WorkBuddy 等 12 处开放。定价 **$1 / $2.70**（缓存 $0.10）非免费，但以「同价更强 + 更省 Token」成为本期量大赛道焦点。
