@@ -6,6 +6,15 @@
 
 每天自动搜集并整理可免费使用的国内外大模型信息，生成精美 HTML 报告。
 
+## 📰 今日摘要（2026-12-03）
+
+> 🆕 **智谱 GLM-5.4 首发双池：首个 Loop Transformer 旗舰**：昨日 API 全渠道上线、今日落地 OpenRouter / Nous。在 750B 规模上把 GLM-5 基座 **28 层循环两次**，官方称智能水平比肩 **2–3T 参数模型**；**1M 上下文 / 128K 输出**、原生支持图像/视频/文件输入、保留式思考默认开、闲时最高 200 tok/s。**$1.40 / $4.40（缓存 $0.26）与 GLM-5.3 同价**、付费非免费，Command Code MOAT 会员免 OR credit 费。同日 Google 发布 **Gemini 4 Live / Live Translate** 实时语音与 70+ 语种同传（首音 0.39s、Tau Voice v2 79.6%），**Live Translate 在 AI Studio / Gemini Live API 有免费档**。
+> 🛠️ **Flint 1.1 开源登 OR 免费池，替换 v1.0**：Recursive 编码模型 **39.8B 总参 / 约 2.5B 激活** MoE、Apache 2.0、262K，官方自测 6 种 agent 框架解决率 **81.6% → 92.0%**、无效工具调用 ≤0.4%，实测 TTFT 0.8s / 65 tok/s；OR + UnoRouter 均免费。
+> 🔐 **OpenRouter 新增 <code>:tee</code> 加密推理端点**：GLM-5.3-Flash / DeepSeek V4.1 Flash 等提供 TEE 版本，请求**加密到 provider 飞地内密钥**，回应 11 月提示词泄露事件（已下线 3 家 provider、移除 125 个端点 ZDR 资格）。**须 <code>provider.tee=true</code> 才走加密路径**，普通请求不自动受保护——非免费标识，而是隐私通道。
+> 📊 **三池清点**：OpenRouter 468→468（+flint-v1.1:free / ~flint-latest:free / particle-1:free 回归 / glm-5.4 与 4 款 :tee，−flint-v1.0:free / step-5-preview / solar-mini4 / kimi-k2-0905），**零价 13→15 / <code>:free</code> 10→12**；价格线 11 笔涨多跌少（<code>~glm-latest</code> 输入 +1619% 疑路由、<code>v4-flash-0731</code> +185%，反向 <code>mimo-v2.6-flash-mopd</code> 双降 50%）。Zen 108 / 免费 10 持平；Nous 409→412 但 <code>:free</code> **2→1**（仅剩 step-3.7-flash:free）。freellm.net **516+ / 31 家 / 234 verified**，G4 Hydrogen 92 榜首。
+> 🔓 **量大在服 + 新 provider**：智谱 <b>GLM-4.7-Flash 长期免费</b>（200K、输入/输出/缓存全免，GLM-4.5-Flash 已移出免费清单）；七牛 <code>conatus-free</code> 至 12/31（实名每日 1 亿、充值 >100 升 10 亿）；商汤 SenseNova 公测全免；天翼星辰 10 亿 Token 领券至 12/15；硅基流动 Xing4.1 至 12/15；Runcrate（GitHub 满 30 天免费 DS V4.1 Flash / GLM-5.3 / Qwen3.8 Flash）、Experiential Labs（DS V4.1 Flash / GPT-6 Luna / Jev 零 token 费）。
+> ⚠️ 前瞻：12/4 SWE-2 Flash 免费截止 · 12/7 火山 glm-5.4 到期 · 12/8 Kimi 科研首批 · 12/10 谷歌智能眼镜首发 · 12/15 天翼停券 + 星辰 Xing4.1 收口 · 12/31 七牛 conatus + Zen Flash 5 折 + TokenHub。
+
 ## 📰 今日摘要（2026-12-02）
 
 > 🛠️ **OR 免费池换血，新增专精工具调用的免费模型**：连续 4 期零进出后，OpenRouter 新增 <code>scaledown/toolcall:free</code>——**约束解码模型（CDM）**，只在给定工具内选函数、填参数，**从不生成普通文本**；**1M 上下文 / 900K 输出**、纯文本、零价；BFCL v3 单工具 93% / 多工具 91%、无效输出 0%、中位延迟 748ms。免费层 20 次/分、50 次/日（充值满 $10 升至 1000 次/日），每请求最多 64 工具、单次仅返回 1 个调用；同款在 Vercel AI Gateway / Kilo Code 亦免费。同期 <code>particle-ai/particle-1:free</code> 撤下。
