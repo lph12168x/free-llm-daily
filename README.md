@@ -6,6 +6,15 @@
 
 每天自动搜集并整理可免费使用的国内外大模型信息，生成精美 HTML 报告。
 
+## 📰 今日摘要（2026-12-04）
+
+> 🆕 **MiniMax M4 落地 OpenRouter：2.74T 开源旗舰登顶开放模型榜首（付费非免费）**：昨夜发布、今日上架 OR（<code>minimax/minimax-m4</code>）。**2.74 万亿总参 / 660 亿激活、1M 上下文**、原生多模态 MoE，Arena 的 Agent Arena Index **1194 分登顶开放模型榜首**（较 Hy4 高 27 分、成本低 15%；较 Kimi K3.1 Pro 高 48 分、成本低 73%），官方 30 项评测 27 项开源第一、Coding 11 项拿下 10 项第一；自研 MSA2 稀疏注意力 + MFlashKV 把 KV 缓存卸载到 SSD，昇腾 950DT 单芯解码 1589 tok/s。**海外 $0.80 / $3.10（缓存 $0.05）、付费非免费**，权重承诺「即将开放」、许可未标——先进前沿值得关注但不在零成本池。
+> ⏰ **SWE-2 Flash 免费今晚关闸**：Cognition 编程模型 SWE-2 Flash 免费期于 **12/4 18:00 UTC（北京 12/5 02:00）收官**，之后 $0.10 / $0.50 每百万 token；Free 档仅 Medium、仅 Devin Desktop / CLI（不含云端）。接棒的 **SWE-2.1 免费至 12/8**。
+> 🔓 **Nous 免费池回补，OR 免费池零进出**：Nous 昨日撤下的 solar-mini4 今日以 <code>upstage/solar-mini-4-5:free</code> 换版回归，<code>:free</code> **1 → 2**（step-3.7-flash:free + solar-mini-4-5:free），另 +3 款 Cohere embedding、总量 412 → 415。OpenRouter **468 持平 / 零价 15 / <code>:free</code> 12 全持平**（+minimax-m4、−deepseek-r1t2-chimera 均付费），现役 12 款 <code>:free</code>：Flint 1.1 / Toolcall / Nemotron 3 Ultra、3.5 Lightning、3.5 Super VL、3 Nano Omni、Gemma 4 31B/26B-A4B、ERNIE-5.5-Flash、Particle-1、LFM3-1.7B、Flint Latest；另 3 款零价无后缀。<b>价格线 10 笔涨多跌少</b>（<code>ling-3.1-flash</code> 双涨 +300%、<code>ripple-65b</code> +100%、<code>sakana-namazu</code> +100%/+50%；反向 <code>v4-flash-0731</code> 输入 −65%）。Zen 108 / 免费 10 持平。
+> 📊 **榜单与第三方路由**：freellm.net **519+ / 31 家 / 237 verified**（12/3 更新），G4 Hydrogen 92 榜首、NIM kimi-k3.1-pro 90（744M/周）、NIM GLM-5.3-Flash 88。llmlatency（12/4）：42 家 API 中 7 家永久免费层（OR / Cohere / Novita / Groq / Gemini / Z.AI / 商汤），OR TTFB 64ms 最快。第三方路由 OrcaRouter 13 款 / Openference 3 款（须 <code>stream:true</code>、50 RPM）/ UnoRouter 112 款 / Command Code MOAT 免费无限量 + 70% 折扣；多源实测提示「免费标签≠可用」——Zen 最稳（P50 2.9s）、OrcaRouter 卡资格、UnoRouter 限 1 请求/分。
+> 🔓 **量大在服**：智谱 <b>GLM-4.7-Flash 长期免费</b>（200K、输入/输出/缓存全免）；七牛 <code>conatus-free</code> 至 12/31（实名每日 1 亿、充值 >100 升 10 亿）；商汤 SenseNova 公测全免；天翼星辰 10 亿 Token 领券至 12/15（另有二手口径称 12/25，以官方实调为准）；硅基流动 Xing4.1 至 12/15；讯飞 Spark Lite 永久 0 元；腾讯云 TokenHub 每模型 100 万 / 1 年。
+> ⚠️ 前瞻：12/7 火山 glm-5.4 到期 + Hy4 preview 下线 · 12/8 SWE-2.1 免费止 · 12/10 谷歌智能眼镜首发 · 12/15 天翼停券 + 星辰 Xing4.1 收口 · 12/31 七牛 conatus + Zen Flash 5 折 + TokenHub。
+
 ## 📰 今日摘要（2026-12-03）
 
 > 🆕 **智谱 GLM-5.4 首发双池：首个 Loop Transformer 旗舰**：昨日 API 全渠道上线、今日落地 OpenRouter / Nous。在 750B 规模上把 GLM-5 基座 **28 层循环两次**，官方称智能水平比肩 **2–3T 参数模型**；**1M 上下文 / 128K 输出**、原生支持图像/视频/文件输入、保留式思考默认开、闲时最高 200 tok/s。**$1.40 / $4.40（缓存 $0.26）与 GLM-5.3 同价**、付费非免费，Command Code MOAT 会员免 OR credit 费。同日 Google 发布 **Gemini 4 Live / Live Translate** 实时语音与 70+ 语种同传（首音 0.39s、Tau Voice v2 79.6%），**Live Translate 在 AI Studio / Gemini Live API 有免费档**。
