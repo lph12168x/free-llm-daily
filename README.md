@@ -6,6 +6,15 @@
 
 每天自动搜集并整理可免费使用的国内外大模型信息，生成精美 HTML 报告。
 
+## 📰 今日摘要（2026-12-05）
+
+> 🆕 **Tinsel Alpha 隐身零价双池空降**：12/4 上架的隐身模型今日同日落地 OpenRouter（<code>stealth/tinsel-alpha</code>）与 OpenCode Zen（<code>tinsel-alpha-free</code>），**输入/输出全零价、1M 上下文 / 94.4 万输出**，定位为「大模型规划、它来逐步执行」的代码编辑、工具调用与文档抽取小模型，支持文/图/音/视频/文件输入。OR 实测 **P50 3.29s / 34 tok/s、3 天可用率 100%**，已有应用跑出 942 万 token。<b>隐私注意</b>：Zen 数据保留 30 天（不用于训练），OR 提示提示词可能被提供方保留、不支持欧盟区域内路由，隐身反馈期随时可能收口。
+> 🧠 **SubQ Savant 1.4 免费登 Zen（4M 上下文）**：Subquadratic 的长上下文推理模型以 <code>subq-savant-1.4-free</code> 进 Zen 免费席，**单次可读 4,194,304 token**，支持工具调用、结构化输出、图片/PDF 输入，官方标注**独立每日请求上限、不用于训练**（请求保留供滥用审查）；官方站另给前 1 万名注册用户 $15 额度（原价 $0.10/$0.50）。**Qwen4-35B-A3B 同日开源**（Apache 2.0、35B 总参/3B 激活、1M、原生多模态，量化后单卡可跑，12 项基准 10 项超 Qwen3.8-27B），OR/Nous 上架 $0.06/$0.36 属付费，**免费路径是权重自部署**。
+> 📊 **三池清点**：OpenRouter **468 → 472 / 零价 15 → 16 / <code>:free</code> 12 持平**（+Tinsel Alpha 零价 + Claude Mythos 5/5.1/5.2、GPT-5.6 Cyber、Qwen4-35B-A3B、R1T2 Chimera 回归均付费，−3 旧付费）；现役 12 款 <code>:free</code> 全持平，另 4 款零价无后缀。<b>价格线 13 笔涨跌互现</b>：<code>gpt-oss-120b</code> 输入 +200%、<code>tencent/hy4</code> 翻倍、<code>kimi-k2.6</code> +46%，反向 <code>mythomax-l2-13b</code> −73%/−78%、<code>v4-pro-0813</code> 输入 −54%、<code>deepseek-v4-pro</code> 输入 −48%。OpenCode Zen **108 → 110 / 免费席 10 → 12**（+tinsel-alpha + subq-savant-1.4，无退场）；Nous **415 → 413 / <code>:free</code> 2 持平**（+tinsel-alpha + qwen4-35b-a3b，−4 款旧 DeepSeek）。
+> 💰 **新羊毛与聚合**：Perplexity Orchestrator 的 DeepSeek V4.1 Flash 与 GLM-5.3 Flash 限时 **$0 至 12/15**（每组织每模型 100 万 token/分，须绑卡并充值 credits）；Vercel AI Gateway 的 Fish Audio S3 Pro / Transcribe 2 Pro 免费至 12/31；ScaleDown 新账户 5000 万 token、12 月免费免绑卡（专用小模型）；Kimi for Science 最高 ¥15 万额度、首批 12/8 截止。freellm.net **520+ / 31 家 / 238 verified**（12/4 目录，G4 Hydrogen 92 榜首）；llmperks **244 款免费模型 / 314 端点 / 17 家在线**；llmlatency（12/5）46 家 API，OR TTFB 96ms。
+> 🔓 **量大在服**：智谱 <b>GLM-4.7-Flash 长期免费</b>（GLM-Z1-Flash 12/1 回归免费清单）、七牛 conatus 至 12/31、硅基流动 Xing4.1 至 12/15、讯飞 Spark Lite 永久 0 元、腾讯云 TokenHub 每模型 100 万/1 年、美团 LongCat 每日 5000 万。⚠️ 网传 $2.89 脚本换购 Google AI Ultra 非官方价，已有订阅被撤。
+> ⚠️ 前瞻：12/7 ZCode 周末包作废 + 火山 glm-5.4 到期 + Hy4 preview 下线 · 12/8 SWE-2.1 免费止 + Kimi 科研首批 · 12/9 无问码清零 · 12/15 Perplexity $0 止 + 星辰 Xing4.1 收口 · 12/31 七牛 conatus + Fish Audio + TokenHub + Zen Flash 5 折。
+
 ## 📰 今日摘要（2026-12-04）
 
 > 🆕 **MiniMax M4 落地 OpenRouter：2.74T 开源旗舰登顶开放模型榜首（付费非免费）**：昨夜发布、今日上架 OR（<code>minimax/minimax-m4</code>）。**2.74 万亿总参 / 660 亿激活、1M 上下文**、原生多模态 MoE，Arena 的 Agent Arena Index **1194 分登顶开放模型榜首**（较 Hy4 高 27 分、成本低 15%；较 Kimi K3.1 Pro 高 48 分、成本低 73%），官方 30 项评测 27 项开源第一、Coding 11 项拿下 10 项第一；自研 MSA2 稀疏注意力 + MFlashKV 把 KV 缓存卸载到 SSD，昇腾 950DT 单芯解码 1589 tok/s。**海外 $0.80 / $3.10（缓存 $0.05）、付费非免费**，权重承诺「即将开放」、许可未标——先进前沿值得关注但不在零成本池。
