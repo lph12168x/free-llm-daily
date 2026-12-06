@@ -6,6 +6,15 @@
 
 每天自动搜集并整理可免费使用的国内外大模型信息，生成精美 HTML 报告。
 
+## 📰 今日摘要（2026-12-06）
+
+> 🧹 **付费目录大清洗，免费池零波动**：脚本清点 <b>OpenRouter 472 → 464</b>、<b>Nous 413 → 404</b>，两边各撤 8 款<b>全付费</b>模型——Mistral <code>devstral-2512</code> / <code>mistral-large</code>（含 2407）/ <code>mistral-saba</code> / <code>mixtral-8x22b-instruct</code> 与 OpenAI <code>gpt-3.5-turbo-0613</code> / <code>16k</code> / <code>gpt-4</code>；llmprices 口径另记 Magnum v4 72B、Mancer Weaver、ReMM 13B 同退。<b>关键：OR 零价 16 / <code>:free</code> 12、Zen 110 / 免费 12 全零进出</b>——付费侧清理，薅免费不受影响。价格线 7 笔：<code>gpt-oss-20b</code> 输入 <b>−82%</b> / 输出 −64%（$0.17/$0.36→$0.03/$0.13）、<code>deepseek-v4-pro</code> 输入 +92%，反向 <code>v4-flash-0731</code> 输出 −33%。
+> ⚠️ **Nous 免费席缩至 1**：12/5 23:29 <code>stepfun/step-3.7-flash:free</code> 撤下，<code>:free</code> 2→1，现役仅 <code>upstage/solar-mini-4-5:free</code>（Tinsel Alpha 虽零价但无 <code>:free</code> 后缀、不计席）；全网 Step 3.7 Flash 免费渠道亦由 2 家减到 1 家。
+> 🆓 **Tinsel Alpha 四处零价**：OR / Zen / Vercel AI Gateway / Kilo Code 均可调、1M 上下文，12/6 0 时 OR 页实测 **28 tok/s、中位延迟 9.76s、3 天可用率 97.19%**（较昨 100% 略降），Hermes Agent 已跑 110 亿 token。<b>限制</b>：大陆与欧盟区内路由不可用、Vercel 须绑卡、免费期提示词可能被保留（不训练），涉密内容勿传。
+> 📊 **全网六进六出**：在线免费模型 **235 持平** / 端点 302 / 提供商 17。新上 Gemini 2.5 Flash（UnoRouter 独家 AA 13.1）、Mn Violet Lotus 12B 与 K Exaone 2.5 回炉、Pplx Decider V1.3（英伟达 Build）、L3 8B Stheno V3.2、Tinsel Alpha；下架 Qwen 3.8 Flash Next（原前十 AA 39.8）、Gemini 3.5 Flash / 2.5 Flash Lite（一日游）、Muse Glimmer 30B、SenseNova 6.8 Flash、Grok Imagine Image。GLM-5.3-Flash 免费渠道 4→3（丢 Openference）。免费榜首 Grok 4.7 AA 46.4 &gt; GLM 5.3 44.8 &gt; Step 5 Preview 43.7。
+> 💰 **新羊毛与量大在服**：WorkBuddy DeepSeek V4.1 Flash 国际版客户端 0 倍率限免至 **12/14**（国内版无）；ZCode 周末包 1 亿 GLM-5.4 明日 09:00 清零、每日 3 亿 GLM-5.3-Flash 连 13 天未发放、下一轮 12/11；AutoClaw 新一周福利迟到 6 天、新用户注册仍领 2 亿 tokens。国内：七牛 conatus 每日 1 亿、minekuai 每日 5000 万、讯飞 Loomy 每日 5000 积分、智谱 GLM-4.7/4.5-Flash 长期免费、腾讯云 TokenHub 每模型 100 万/1 年、美团 LongCat 每日 5000 万、SCNet 新客 1000 万 + 10 点 0.1 元抢 5000 万。freellm.net **517+ / 31 家 / 235 verified**（12/6）：G4 Hydrogen 92 榜首、NIM kimi-k3.1-pro 89、NIM GLM-5.3-Flash 88。
+> ⚠️ 前瞻：12/7 ZCode 周末包清零 + 腾讯云 hy4-preview 下线 · 12/8 SWE-2.1 免费止 + Kimi 科研首批 · 12/14 WorkBuddy 限免止 · 12/15 Perplexity $0 止 + 星辰 Xing4.1 收口 · 12/31 七牛 conatus + Fish Audio + TokenHub + Zen Flash 5 折。
+
 ## 📰 今日摘要（2026-12-05）
 
 > 🆕 **Tinsel Alpha 隐身零价双池空降**：12/4 上架的隐身模型今日同日落地 OpenRouter（<code>stealth/tinsel-alpha</code>）与 OpenCode Zen（<code>tinsel-alpha-free</code>），**输入/输出全零价、1M 上下文 / 94.4 万输出**，定位为「大模型规划、它来逐步执行」的代码编辑、工具调用与文档抽取小模型，支持文/图/音/视频/文件输入。OR 实测 **P50 3.29s / 34 tok/s、3 天可用率 100%**，已有应用跑出 942 万 token。<b>隐私注意</b>：Zen 数据保留 30 天（不用于训练），OR 提示提示词可能被提供方保留、不支持欧盟区域内路由，隐身反馈期随时可能收口。
