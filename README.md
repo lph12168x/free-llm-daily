@@ -6,6 +6,15 @@
 
 每天自动搜集并整理可免费使用的国内外大模型信息，生成精美 HTML 报告。
 
+## 📰 今日摘要（2026-12-07）
+
+> ⚠️ **ERNIE 免费席退场，唯一中国免费档消失**：脚本清点（12/07 13:16）<b>OpenRouter 撤 <code>baidu/ernie-5.5-flash-preview:free</code></b>，仅留付费版 $0.28/$1.13 每百万（缓存 $0.028），OR 的 <code>:free</code> 池 **12→11**、零价 **16→15**；<b>Nous 上架付费版并撤 <code>tencent/hy4-preview</code></b>（总量 404 持平、<code>:free</code> 1 席），<b>Zen 110 / 免费 12 零进出</b>。价格线 6 笔：<code>glm-5.3-flash</code> 输入 <b>−76%</b> / 输出 −84%（$0.15/$0.50→$0.0356/$0.0815）、<code>gemma-3-27b</code> 输出 −64%、<code>deepseek-v3.2</code> 输出 −47%，反向 <code>v4-pro-0813</code> / <code>~deepseek-pro-latest</code> 输入各 +130%。
+> 👑 **榜首易主 · 全网收缩**：Grok 4.7（AA 46.4）回归两天即下线，<b>GLM 5.3（AA 44.8）重回第一</b>，GLM 5.2 新进前十；UnoRouter 砍 7 路由（98→91），Together AI 以 98 款反超成免费模型最多提供商；全网在线免费模型 **235→230** / 端点 302→295 / 提供商 17。前十：GLM 5.3 44.8 &gt; Step 5 Preview 43.7 &gt; GLM 5.3 Flash 41.8 &gt; Gemini 3.8 Flash 40.9 &gt; DS V4.1 Flash 1017 39.5。
+> 🆓 **两进七出**：新上 Gemini Robotics ER 2 Preview、Muse Glimmer 30B（均 UnoRouter 回炉、无 AA）；下架 Grok 4.7、Gemini 3.1 Flash Lite / 2.5 Flash（一日游）、Xing4.0 29B A4B、GLM 4.5 Flash（回炉仅三天）、Big Pickle、L3 8B Stheno V3.2。Gemma 4 31B / Hy3 各丢 UnoRouter 一条渠道。
+> ⏰ **今晨兑现**：ZCode 周末包 1 亿 GLM-5.4 今晨 09:00 作废、每日 3 亿 GLM-5.3-Flash 连 14 天未发放（下轮 12/11）；腾讯云 hy4-preview 0 点下线切 hy4、SiliconFlow 同步撤端点；GLM Coding Plan 的 GLM-5.3-Flash 消耗减半至 12/24。
+> 💰 **新羊毛与量大在服**：WorkBuddy DeepSeek V4.1 Flash 国际版客户端 0 倍率限免至 **12/14**（今日第 7 天，国内版无）；AutoClaw 新一周福利迟到 7 天、注册仍领 2 亿 tokens。国内：七牛 conatus 每日 1 亿、minekuai 每日 5000 万、讯飞 Loomy 每日 5000 积分、智谱 GLM-4.7/4.5-Flash 长期免费、腾讯云 TokenHub 每模型 100 万/1 年、美团 LongCat 每日 5000 万、SCNet 新客 1000 万。llmlatency（12/7）：42 家 API 中 **7 家永久免费层**（OR/Cohere/Novita/Groq/Z.AI/Gemini/SenseNova）、OR TTFB 64ms 最快。freellm.net **517+ / 31 家 / 235 verified**（12/6）：G4 Hydrogen 92 榜首。
+> ⚠️ 避坑：freellm.net / llmprices 等仍把已撤 <code>:free</code> 的 ERNIE 标为免费（榜上 82 分）、Zen 文档页仍列接口已撤的 tidepool、llmperks 已下线 big-pickle 但官方仍列——一律回官方核。前瞻：12/8 SWE-2.1 免费止 + Kimi 科研首批 · 12/14 WorkBuddy 限免止 · 12/15 Perplexity $0 止 + 星辰收口 · 12/31 七牛 conatus + Fish Audio + TokenHub + Zen Flash 5 折。
+
 ## 📰 今日摘要（2026-12-06）
 
 > 🧹 **付费目录大清洗，免费池零波动**：脚本清点 <b>OpenRouter 472 → 464</b>、<b>Nous 413 → 404</b>，两边各撤 8 款<b>全付费</b>模型——Mistral <code>devstral-2512</code> / <code>mistral-large</code>（含 2407）/ <code>mistral-saba</code> / <code>mixtral-8x22b-instruct</code> 与 OpenAI <code>gpt-3.5-turbo-0613</code> / <code>16k</code> / <code>gpt-4</code>；llmprices 口径另记 Magnum v4 72B、Mancer Weaver、ReMM 13B 同退。<b>关键：OR 零价 16 / <code>:free</code> 12、Zen 110 / 免费 12 全零进出</b>——付费侧清理，薅免费不受影响。价格线 7 笔：<code>gpt-oss-20b</code> 输入 <b>−82%</b> / 输出 −64%（$0.17/$0.36→$0.03/$0.13）、<code>deepseek-v4-pro</code> 输入 +92%，反向 <code>v4-flash-0731</code> 输出 −33%。
