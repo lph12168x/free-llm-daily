@@ -6,6 +6,15 @@
 
 每天自动搜集并整理可免费使用的国内外大模型信息，生成精美 HTML 报告。
 
+## 📰 今日摘要（2026-12-08）
+
+> 🔐 **加密推理赛道落地**：脚本清点（12/08 13:18）<b>OpenRouter 464→470</b>，新增 <code>gemma-4-26b-a4b-it:tee</code> / <code>qwen4-35b-a3b:tee</code> / <code>inkling-2-mini:tee</code> / <code>glm-5.1:tee</code> / <code>glm-5.2:tee</code> 共 **5 款 TEE 加密推理端点**（请求加密至飞地内密钥），另 +<code>gemini-3.1-flash-lite-image:batch</code> +<code>ling-3.2-flash</code> 付费、−<code>amazon/nova-premier-v1</code>；<b>Nous 404→409</b> 同步 5 款 <code>:tee</code>+ling-3.2-flash。背景：11 月提示词泄露后 OR 下线 3 家 provider、移除 125 端点 ZDR，12/1 上线 <code>provider.tee=true</code>，本期为具体端点首次批量落地（非免费但隐私价值高）。价格线 10 笔：<code>inkling-2-mini</code> 双降 59%、<code>gemma-4-26b-a4b-it</code> 输入 −34%/输出 −27%、<code>gemma-3-4b</code> 输出 −50%、<code>nemotron-3-ultra</code> 输入 −50%，反向 <code>mimo-v2.6-flash-mopd</code> / <code>lingsante-3.1-air-vl</code> 各双涨 100%、<code>qwen3.6-27b</code> 输出 +22%。
+> 🧠 **蚂蚁 Ling-3.2-flash 权重 MIT 开源**：12/08 00:58（北京）放出 <code>inclusionAI/Ling-3.2-flash</code>，560B 总参 / 25B 激活、原生多模态（文/图/视频）、1M 上下文，DeepSWE 72.1%（上代 59.7%）、AA v5 30→33，参考部署 8×141GB 或 4 卡 Blackwell；同日 OR+Nous 上架付费版 $0.30/$0.90（11/28 免费期已收），免费路径为权重自部署不计零成本池。
+> ✅ **三池免费席零进出**：OR 零价 15 / <code>:free</code> 11、Zen 110→111 免费 12（+<code>amazon-ergo-1.0</code> $1.10/$3.30 +<code>deepseek-v4.1-flash-ultra-fast</code> $1.20/$4.80 两款付费、−<code>claude-sonnet-4-5</code>）、Nous <code>:free</code> 1（仅 solar-mini-4-5）全持平。
+> ⏰ **今日关闸**：Cognition SWE-2.1 在 Devin Desktop/CLI 自助套餐免费至 **12/8 太平洋时间**（不含云端、Ultrafast 不参与），之后 $0.50/$2.50 每百万至 2027/1/30；Kimi for Science 最高 **$20,000 API credits**（约 70 亿 token）首批申请今日截止。
+> 💰 **新羊毛与量大在服**：ZAI 桌面智能体 4.0.56（12/8 发版）新用户登录 EOP 账号送 **3 天 GLM-5.4 免费算力** / 1M 上下文 / 免填 Key；xAI Grok API 新户 $25 + 开启数据共享每月 $150。七牛 conatus 每日 1 亿至 12/31（单笔充 100 升 10 亿、缓存输入也计入）；GLM Coding Plan 7 天体验卡 2000 积分、GLM-5.3-Flash 消耗减半至 12/24；WorkBuddy DS V4.1 Flash 客户端限免至 12/14。智谱 8 款长期免费（GLM-4.7-Flash / 4-Flash-250414 / Z1-Flash + 3 个 V 系 + CogView/CogVideoX-Flash，GLM-4.5-Flash 已下架）。llmlatency（12/8 04:41 UTC）：**46 家 API**、7 家永久免费层、OR TTFB 97ms、Geometric 13ms 最快、Google/SambaNova 两起故障。freellm.net **516+ / 31 家 / 234 verified**（12/7）：G4 Hydrogen 92 榜首。
+> ⚠️ 避坑：Zen 文档页仍列接口已撤的 tidepool、buguoshixc 仍把智谱已下架的 GLM-4.5-Flash 标为免费、llmperks 仍按 12/7 口径（OR 15 款）——第三方普遍滞后，一律回官方核。前瞻：12/9 无问码清零 · 12/11 ZCode 周末包 · 12/14 WorkBuddy 限免止 · 12/15 Perplexity $0 止 + 星辰收口 · 12/31 七牛 conatus + Fish Audio + TokenHub + Zen Flash 5 折。
+
 ## 📰 今日摘要（2026-12-07）
 
 > ⚠️ **ERNIE 免费席退场，唯一中国免费档消失**：脚本清点（12/07 13:16）<b>OpenRouter 撤 <code>baidu/ernie-5.5-flash-preview:free</code></b>，仅留付费版 $0.28/$1.13 每百万（缓存 $0.028），OR 的 <code>:free</code> 池 **12→11**、零价 **16→15**；<b>Nous 上架付费版并撤 <code>tencent/hy4-preview</code></b>（总量 404 持平、<code>:free</code> 1 席），<b>Zen 110 / 免费 12 零进出</b>。价格线 6 笔：<code>glm-5.3-flash</code> 输入 <b>−76%</b> / 输出 −84%（$0.15/$0.50→$0.0356/$0.0815）、<code>gemma-3-27b</code> 输出 −64%、<code>deepseek-v3.2</code> 输出 −47%，反向 <code>v4-pro-0813</code> / <code>~deepseek-pro-latest</code> 输入各 +130%。
