@@ -6,6 +6,15 @@
 
 每天自动搜集并整理可免费使用的国内外大模型信息，生成精美 HTML 报告。
 
+## 📰 今日摘要（2026-12-11）
+
+> 📊 **Grok 4.7 回归空降榜首**：Grok 4.7（AA **46.4**、上下文 50 万、xAI）今日重回目录即登顶，把 GLM 5.3 挤至第二、Qwen 3.8 27B 跌出前十，**仅 UnoRouter 一家免费渠道**（`grok-4.7:free`、免绑卡、共享容量按模型限流）。同批 UnoRouter 独家新上 `gemini-3.5-flash:free`（AA 33.6、1M）、`gpt-6.1-sol:free`（110 万上下文）、`gpt-4o-mini:free`（AA 6.7）。UnoRouter 加 4 砍 5（94→93）；真正全网下架 5 款：Step 3.7 Flash、Axon 1.8 Flash（只活一天）、Muse Glimmer 30B、Flint V1.0、Particle-1。全网免费模型 **231→230**、端点 **297**、提供商 16；Together AI（98 款）仍最多。
+> 🆕 **三池官方接口零进出**：OR **474→474**、零价 14 与 `:free` 11 全持平（现役 11 款：Muse Ember 1.1 / Flint Latest / Flint 1.1 / Toolcall / LFM3-1.7B / Nemotron 四款 / Gemma 4 两款，另 3 款零价无后缀 Lyria 3 Pro/Clip + Free Router）；Zen **116→117**（+`gemini-nano-banana-3` 付费档）、免费席 12 持平；Nous **414→414**、`:free` 1 持平（`upstage/solar-mini-4-5:free`）。
+> 🧠 **OR 价格线 15 笔**：降——`deepseek-v4.1-flash` 双降 58%（$0.12/$0.48→$0.0498/$0.1992）、`tencent/hy4` 双降 50%、`gemma-4-26b-a4b-it` 双降 57%/47%、`qwen3.5-397b-a17b` 双降 10%/17%、`~deepseek-pro-latest` 输出 −91%；升——`deepseek-v4-pro-0813` 输入 **+325%**/输出 −55%、`nemotron-3.5-lightning` 输入 +100%/输出 +60%、`~kimi-latest` 双涨 32%/29%、`~deepseek-flash-latest` 双涨 30%。
+> ⏰ **羊毛提醒**：<b>ZCode</b> 周末包今晚 19:00 开领、23:00 生效、12/14 09:00 清零，每日 3 亿 GLM-5.3-Flash 连续 **18 天未发**；<b>WorkBuddy DeepSeek V4.1 Flash</b> 国际版客户端 0 倍率限免至 12/14（今日第 11 天、剩 3 天）；<b>AutoClaw</b> 新一周福利迟到十一天、新用户注册 2 亿 Token 官网在挂；七牛 <b>conatus 每日 1 亿</b>至 12/31（单笔充 100 升 10 亿）；Hy4 flash 免费至 12/31。<b>新发布</b>：Google Gemini Transcribe 1 / Live 1（12/10，Free 档全免、付费降最多 36%）、Anthropic Claude Duet 无等候名单登陆 150+ 国家。
+> 💰 **量大在服**：UnoRouter `grok-4.7:free`（AA 46.4、50 万上下文，今日榜首）；OR `meta/muse-ember-1.1:free`（AA 41、1M、228 tok/s，12/15 前免费，今日首选）/ `recursive/flint-v1.1:free`（39.8B/2.5B、solve 92%）/ `scaledown/toolcall:free`（BFCL v3 93%）；Zen `deepseek-v4.1-flash-free`（AA 39.5）；G4 Hydrogen（Google AI Studio Free Tier 全免）；智谱 GLM-4.7-Flash 长期免费；Nous solar-mini-4-5:free。全网前十：Grok 4.7（46.4）> GLM 5.3（44.8）> Step 5 Preview（43.7）> GLM 5.3 Flash（41.8）> Gemini 3.8 Flash（40.9）。
+> ⚠️ 避坑：第三方「全网目录」口径与官方接口不同——微信日报记 OR 15→14（Particle-1）属聚合站目录，而 OR 官方接口该款 12/10 已撤、今日零进出；perq 仍标已撤的 Tinsel Alpha——一律回官方核。前瞻：12/12 Qoder MiniMax M4 限免收官 · 12/14 WorkBuddy 限免止 + ZCode 周末包清零 · **12/15 Muse Ember 1.1 免费结束转 $0.07/$0.35** + Perplexity $0 止 + 星辰收口 · 12/31 七牛 conatus + Fish Audio + TokenHub + Zen Flash 5 折。
+
 ## 📰 今日摘要（2026-12-10）
 
 > 📊 **OR 免费池收缩**：OR 官方接口 **476→474**，−<code>particle-ai/particle-1:free</code>（零价兼 <code>:free</code>）、−<code>tencent/hy4-preview</code>（付费），零价 **15→14**、<code>:free</code> **12→11**，现役 11 款（Muse Ember 1.1 / Flint 1.1 & Latest / Toolcall / Nemotron 四款 / Gemma 4 两款 / LFM3-1.7B）；另 3 款零价无后缀（Lyria 3 Pro/Clip、Free Router）。Zen **116→116** 免费席 12 持平（<code>flint-40b-free</code>→<code>flint-v1.1-free</code> 更名）；Nous **414→414**、<code>:free</code> 1 持平（solar-mini-4-5）。
