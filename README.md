@@ -6,6 +6,15 @@
 
 每天自动搜集并整理可免费使用的国内外大模型信息，生成精美 HTML 报告。
 
+## 📰 今日摘要（2026-12-14）
+
+> 🆕 **GPT-6.3 Astra 发布并同日上架三池**：OpenAI 12/11 推出新旗舰 `gpt-6.3-astra`（距上代仅 24 天），原生音视频理解 + Codex/Responses API「持续模式」（复杂任务可连续运行超一天）、1.05M 上下文、知识截止 2026-05-18。**Terminal-Bench 4.1 得分 67.3%**，高于 Claude Fable 5.2（65.8%）与 Gemini 4 Neon（61.2%），单任务成本 $4.40 不到 Fable（$49.98）的 1/10。API 刊例价与 6.2 持平：**输入 $8 / 输出 $40 / 缓存输入 $0.40**（每百万 token），订阅额度提至 3 倍。**付费模型，免费用户不在开放名单**（免费版/Go 仍是 GPT-6 Luna）。OR 目录同步大清洗：撤 gpt-5-image / gpt-5-pro / o3 / o3-pro / tencent/hy3 等 10 款付费档，仅 +Astra 正价与 :batch。
+> 📊 **三池官方接口**：OR **474→466**（−8 全为付费清理，零价 14 与 `:free` 11 全平）；Zen **117→128**（+11 以 TTS/语音转写/图像付费档为主 + Astra，免费席 **12→11**，撤 `seaglass-alpha-free`）；Nous **414→412**、`:free` 1 持平（仅 `upstage/solar-mini-4-5:free`）。现役 OR 11 款 `:free`：Muse Ember 1.1 / Flint Latest / Flint 1.1 / Toolcall / LFM3-1.7B / Nemotron 四款 / Gemma 4 两款，另 3 款零价无后缀（Lyria 3 Pro/Clip、Free Router）。
+> 🧠 **OR 价格线 48 笔**（$/百万 token，涨多跌少）：涨——`kimi-k3` 输入 **+681%**（$0.19→$1.50）、`qwen3.8-27b` 输入 +650%、`deepseek-v4.1-flash-1017` 输入 +567%/输出 +380%、`~deepseek-pro-latest` 双涨 296%、`inkling-2-small` 双涨 100%（限免回归）；降——`nemotron-3.5-lightning` 输入 −60%/输出 −44%、`glm-5.2` 输出 −58%、`muse-glimmer-30b` 输入 −57%、`kimi-k3` 输出 −53%、`glm-5.3-flash` 双降 30%/29%。
+> ⏰ **羊毛收口**：**Muse Ember 1.1 免费今日最后一天**（Meta Research 标 12/15、开发者帖标 12/8–14，稳妥按今日前用完，明日 $0.07/$0.35）；**ZCode 周末包** 1 亿 GLM-5.4 今晨 09:00 已清零，每日 3 亿连续 18 天未发；**WorkBuddy DS V4.1 Flash** 国际版限免今日止；**天翼 AI 10 亿券**明日 12/15 截止（Xing4.1-Preview 专享）；七牛 conatus 每日 1 亿至 12/31；Fortytwo 免费跑 DS V4.1 Flash 1017（10 次/分、250 次/时）。
+> 💰 **量大在服**：UnoRouter `grok-4.7:free`（AA 46.4、50 万上下文、独家榜首）；OR `meta/muse-ember-1.1:free`（AA 41、1M、150 RPM，今日最后一天）/ `recursive/flint-v1.1:free`（39.8B/2.5B、solve 92%）/ `scaledown/toolcall:free`（BFCL v3 93%）；Zen `deepseek-v4.1-flash-free`（AA 39.5）；G4 Hydrogen（Google AI Studio Free Tier 全免）；智谱 GLM-4.7-Flash 长期免费；Nous solar-mini-4-5:free。
+> ⚠️ 第三方口径：NVIDIA NIM 免费端点 39→34（撤 5 个 nemotron-3.5 解析/嵌入/重排工具位、对话位未动）、千问 decision-model-preview 今日下线标注日——仅作动态参考，聚合站普遍滞后或误标，一律回官方接口核。前瞻：12/15 Muse Ember 1.1 免费结束 + 天翼 10 亿券止 + Perplexity $0 止 + 星辰收口 · 12/21 千帆双十二 · 12/24 GLM Coding Plan 五折止 · 12/31 讯飞 8 位 + SCNET + Openference + 七牛 conatus + Fish Audio + TokenHub + Zen Flash 5 折集中收口。
+
 ## 📰 今日摘要（2026-12-11）
 
 > 📊 **Grok 4.7 回归空降榜首**：Grok 4.7（AA **46.4**、上下文 50 万、xAI）今日重回目录即登顶，把 GLM 5.3 挤至第二、Qwen 3.8 27B 跌出前十，**仅 UnoRouter 一家免费渠道**（`grok-4.7:free`、免绑卡、共享容量按模型限流）。同批 UnoRouter 独家新上 `gemini-3.5-flash:free`（AA 33.6、1M）、`gpt-6.1-sol:free`（110 万上下文）、`gpt-4o-mini:free`（AA 6.7）。UnoRouter 加 4 砍 5（94→93）；真正全网下架 5 款：Step 3.7 Flash、Axon 1.8 Flash（只活一天）、Muse Glimmer 30B、Flint V1.0、Particle-1。全网免费模型 **231→230**、端点 **297**、提供商 16；Together AI（98 款）仍最多。
