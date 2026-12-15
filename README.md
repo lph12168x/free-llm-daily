@@ -6,6 +6,15 @@
 
 每天自动搜集并整理可免费使用的国内外大模型信息，生成精美 HTML 报告。
 
+## 📰 今日摘要（2026-12-15）
+
+> 🆕 **GLM-5.3 免费空降 OpenRouter**：智谱 GLM-5.3（`glm-5.3-20260816`，8/18 发布）今日以免费档重新出现在 OR 官方接口——`z-ai/glm-5.3:free` 与 `~z-ai/glm-latest:free`，**输入 $0 / 输出 $0**、**1,048,576 token** 上下文、支持推理/工具调用，Artificial Analysis 智能指数 **32**（GPQA Diamond 91.7%、AutomationBench 62.2%、Terminal-Bench 4.1 40.9%），主打复杂软件工程与长程智能体任务。免费档 **20 次/分、50 次/天**（充值 $10 升 1000 次/天、00:00 UTC 重置）；同款 **Together AI**（GLM-5.3-FP8）亦 fair-use 免费。当前免费池里最能打的一档之一，OR 零价池随之 **14→16**、`:free` **11→13**。
+> 📊 **三池官方接口**：OR **466→469**（+GLM-5.3 两款免费档 + DeepSeek 1214 付费，无退场）；Zen **128→129**（+`deepseek-v4.1-flash-fast`，未标 pricing、须客户端实测，免费席 10 平）；Nous **412→413**（+`deepseek/deepseek-v4.1-flash-1214` 付费，`:free` 1 平）。新旗舰 **DeepSeek V4.1 Flash 1214**（12/14 发布、约 $0.08/$0.10）三池同日落地、**付费非免费**。现役 OR 13 款 `:free`：GLM 5.3 / ~GLM latest / Muse Ember 1.1 / Flint Latest / Flint 1.1 / Toolcall / LFM3-1.7B / Nemotron 四款 / Gemma 4 两款，另 3 款零价无后缀（Lyria 3 Pro/Clip、Free Router）。
+> 🧠 **OR 价格线 37 笔**（$/百万 token，震荡剧烈）：涨——`~deepseek-flash-latest` 输入 **+208%**、`deepseek-v4.1-flash` 输出 +141%、`~glm-flash-latest` 输出 +126%、`kimi-k3` 输出 +112%、`nemotron-3.5-lightning` 输出 +67%；降——`qwen3.8-27b` 输入 **−92%**（$0.45→$0.035）、`deepseek-v4.1-flash-1017` 输入 −88%、`kimi-k3` 输入 −87%、`glm-5.3-flash` 输入 −43%。
+> ⏰ **羊毛收口**：**Muse Ember 1.1 免费今日最后一天**（官方 changelog 明确 free through 12/15，明日 $0.07/$0.35）；**天翼 AI 10 亿券**今日 12/15 截止（Xing4.1-Preview 专享）；**Perplexity** $0 档今日止；**硅基流动 Xing4.1** 限免今日收口（12/16–20 转 2 折）；七牛 conatus 每日 1 亿至 12/31；Fortytwo 免费跑 DS V4.1 Flash 1017（10 次/分、250 次/时）。
+> 💰 **量大在服**：OR `z-ai/glm-5.3:free`（AA 32、1M，今日新上架）/ `meta/muse-ember-1.1:free`（AA 41、1M、150 RPM，今日最后一天）/ `recursive/flint-v1.1:free`（39.8B/2.5B、solve 92%）/ `scaledown/toolcall:free`（BFCL v3 93%）；Zen `deepseek-v4.1-flash-free`（AA 39.5）；G4 Hydrogen（Google AI Studio Free Tier 全免）；智谱 GLM-4.7-Flash 长期免费；Nous solar-mini-4-5:free。
+> ⚠️ 第三方口径：freellm.net 521+/31 家/239 verified（12/14 更新，榜首 Gemini 4 Hydrogen 92、GLM 5.3 free 91、Muse Ember 89）；llmperks 记 GLM-5.3 免费于 OR + Together AI 两家。第三方全网目录与官方接口口径不同，仅作动态参考，聚合站普遍滞后或误标，一律回官方接口核。前瞻：12/16–20 硅基流动 Xing4.1 转 2 折 · 12/21 千帆双十二收官 · 12/24 GLM Coding Plan 五折止 · 12/31 讯飞 8 位 + SCNET + Openference + 七牛 conatus + Fish Audio + TokenHub + Zen Flash 5 折集中收口。
+
 ## 📰 今日摘要（2026-12-14）
 
 > 🆕 **GPT-6.3 Astra 发布并同日上架三池**：OpenAI 12/11 推出新旗舰 `gpt-6.3-astra`（距上代仅 24 天），原生音视频理解 + Codex/Responses API「持续模式」（复杂任务可连续运行超一天）、1.05M 上下文、知识截止 2026-05-18。**Terminal-Bench 4.1 得分 67.3%**，高于 Claude Fable 5.2（65.8%）与 Gemini 4 Neon（61.2%），单任务成本 $4.40 不到 Fable（$49.98）的 1/10。API 刊例价与 6.2 持平：**输入 $8 / 输出 $40 / 缓存输入 $0.40**（每百万 token），订阅额度提至 3 倍。**付费模型，免费用户不在开放名单**（免费版/Go 仍是 GPT-6 Luna）。OR 目录同步大清洗：撤 gpt-5-image / gpt-5-pro / o3 / o3-pro / tencent/hy3 等 10 款付费档，仅 +Astra 正价与 :batch。
