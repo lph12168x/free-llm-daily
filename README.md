@@ -6,6 +6,15 @@
 
 每天自动搜集并整理可免费使用的国内外大模型信息，生成精美 HTML 报告。
 
+## 📰 今日摘要（2026-12-16）
+
+> 🆕 **OpenRouter 免费池 +2**：`scaledown/toolcall-fast:free` 与零价 `google/lyria-4` 上架，OR **469→473**、零价 **16→18**、`:free` **13→14**。Toolcall Fast 是 ScaleDown 约束解码模型的提速版：输入 **100K**、输出 90K，只返回工具调用、`content` 恒为 `null`（厂商报 BFCL v3 单工具 93%、无效输出 0%，实测约 45 tok/s、首字 3.1s），免费档 **20 次/分·50 次/天**；坑：不支持 `tool_choice:none`、stream 会 400 且「无法拒绝」，别当聊天模型用。Lyria 4 为 Google 音乐生成模型，OR token 零价、1M 上下文，但**官方 API 按次 $0.10/首**，token 零价 ≠ 生成免费。
+> 🧠 **谷歌双发**：**Gemini Decision 2** 不生成文本、一步返回是/否·多选·评分的校准概率，AA Decision Index **79**（+13，并列榜首）、端到端 **120–170ms**、256K、支持文/图/音/视频/PDF；定价 $0.10 输入 / $0 输出，**Google AI Studio 提供 no-cost tier** 可零成本原型验证，OR 走 Decisions API（非 chat 端点）、Zen 已列 $0.10/$0。**Lyria 4** 支持 45 秒–5 分钟 48kHz 音乐、局部替换人声/鼓点与多语种歌词翻译，已上 Flow Music / Gemini API / AI Studio。两款均不计入零价池。
+> 📊 **三池官方接口**：OR **469→473**（+2 免费 +3 付费，−ling-3.0-flash-vl）；Zen **129→129**（接口免费席 11 平，文档页 tidepool 仍滞后）；Nous **413→412**（+qwen3.8-flash-next 付费，−elorian/glimpse、−ling-3.0-flash-vl）。**OR 价格线 33 笔**：涨——`deepseek-v4.1-flash-1214` 输出 **+500%**（$0.10→$0.60）/输入 +88%、`solar-mini-4-5` 双涨 200%、`nemotron-3-ultra` 输出 +83%、`glm-5.3-flash` 输入 +76%；降——`ling-3.1-flash` 双降 **−75%**、`inkling-2-small` 双降 50%、`ds-v4.1-flash-1017` 输出 −50%、`glm-5.1` 双降 33%。
+> ⏰ **关闸与在服**：**Muse Ember 1.1** 免费窗口太平洋时间 12/15 23:59（北京今日 **15:59**）收口，之后 $0.07/$0.35，今晨接口仍标免费；**硅基流动 Xing4.1** 昨夜免费结束、今起至 12/20 转 2 折（价目页免费模型 11→10）；天翼 10 亿券、Perplexity $0、腾讯云 Token Plan 5 折昨夜止。在服：ScaleDown 5 款任务型模型 12 月全免 + 新户 5000 万、七牛 conatus 每日 1 亿至 12/31、智谱 GLM-4.7-Flash / 4.6V-Flash 长期免费、G4 Hydrogen 在 AI Studio 免费。
+> 💰 **现役免费强模**：OR `z-ai/glm-5.3:free`（AA 32、1M）/ `meta/muse-ember-1.1:free`（AA 41、1M，今日止）/ `recursive/flint-v1.1:free`（solve 92%）/ `scaledown/toolcall:free`（BFCL v3 93%）/ 新增 `toolcall-fast:free`；Zen `deepseek-v4.1-flash-free`（AA 39.5）；G4 Hydrogen（AI Studio 全免）；Nous `solar-mini-4-5:free`。
+> ⚠️ 第三方口径：freellm.net 521+/31 家/239 verified（12/15 目录，榜首 G4 Hydrogen 92、GLM 5.3 free 91、Muse Ember 89）；llmperks（12/16 02:44 UTC）智能体免费 119 款/15 家；llmprices 17 款零价、当日 22 笔变价。第三方普遍滞后，一律回官方接口核。前瞻：12/17 Qoder Bot 止 · 12/18 百炼 DeepSeek 闲时扩围 · 12/20–21 讯飞 10 亿 / 火山 M4 八折 · 12/21 千帆双十二 · 12/24 GLM Flash 五折止 · 12/31 集中收口。
+
 ## 📰 今日摘要（2026-12-15）
 
 > 🆕 **GLM-5.3 免费空降 OpenRouter**：智谱 GLM-5.3（`glm-5.3-20260816`，8/18 发布）今日以免费档重新出现在 OR 官方接口——`z-ai/glm-5.3:free` 与 `~z-ai/glm-latest:free`，**输入 $0 / 输出 $0**、**1,048,576 token** 上下文、支持推理/工具调用，Artificial Analysis 智能指数 **32**（GPQA Diamond 91.7%、AutomationBench 62.2%、Terminal-Bench 4.1 40.9%），主打复杂软件工程与长程智能体任务。免费档 **20 次/分、50 次/天**（充值 $10 升 1000 次/天、00:00 UTC 重置）；同款 **Together AI**（GLM-5.3-FP8）亦 fair-use 免费。当前免费池里最能打的一档之一，OR 零价池随之 **14→16**、`:free` **11→13**。
