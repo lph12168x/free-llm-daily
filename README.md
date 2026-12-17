@@ -6,6 +6,14 @@
 
 每天自动搜集并整理可免费使用的国内外大模型信息，生成精美 HTML 报告。
 
+## 📰 今日摘要（2026-12-17）
+
+> 🔻 **Muse Ember 免费窗收官，OR 免费席 −1**：昨日预告兑现——Meta Muse Ember 1.1 免费窗于太平洋 12/15 23:59（北京 12/16 15:59）关闭。OR 官方接口今日撤 `meta/muse-ember-1.1:free`、上付费版 `meta/muse-ember-1.1`（$0.07/$0.35），目录 **473 持平**但**零价 18→17**、`:free` **14→13**；Nous 同步 +付费版。现役 13 款 `:free`：GLM 5.3 / ~GLM latest / Flint Latest / Flint 1.1 / Toolcall / Toolcall Fast / LFM3-1.7B / Nemotron 四款 / Gemma 4 两款。⚠️ Zen 接口仍标 muse-ember 免费、文档页仍列已撤的 tidepool，第三方普遍滞后，以 OR 官方为准。
+> 🧠 **谷歌全双工 Gemini Live 1 发布，API 有免费档**：12/16 谷歌发 **Gemini Live 1** 与首款全双工 **Gemini Live Duplex 1**（边看/边听/边说，AA Speech-to-Speech 榜首发第 1、Full-Duplex-Bench v1.5 88.4%、70+ 语种/2000+ 音色），均上 **Google AI Studio + Live Interactions API**，官方定价页明示 **Live Duplex 1 提供免费档**（付费纯语音 $0.09/分、视频 $0.105/分，后台 token 另计）。同日 **Perplexity 开源 Hydra 1 Flash**（321B MoE、基于 GLM-5.3-Flash 后训练、4 智能体 WANDR 80.6%、MIT 权重）可自部署；LangChain `raven-1`（轨迹评估模型）在 LangSmith 免费至 12/31、OR 走 Decisions API。两款均不计入零价池但值得试。
+> 📊 **三池官方接口**：OR **473→473**（撤 Muse Ember 免费、上付费）；Zen **129→132**（+gemini-decision-2 / muse-image-2.0 / muse-video-2.0 均付费档，免费席 11 平）；Nous **412→413**（+muse-ember 付费，免费仍仅 `solar-mini-4-5:free`）。**OR 价格线 23 笔**：涨——`deepseek-v4-pro` 输入 **+77%**（$0.50→$0.89）、`glm-5.1` 双涨 ~49%、`qwen3-vl-235b` 输出 +116%；降——`deepseek-v4.1-flash-1214` 输入 **−77%**（$0.15→$0.034）/输出 −23%、`nemotron-3-ultra` 双降 40%/45%、`qwen3.5-35b-a3b` 输入 −57%。
+> ⏰ **羊毛 / 关闸**：硅基流动实名送 **16 元通用券**（至 2027/1/1）+ Xing4.1 转 2 折至 12/20；华为云码道新户 300 积分（12/31）、秒悟 Meoo 首月 5000 积分、福州鼓楼词元平台每日 10 亿体验池（12/20 止）。在服：ScaleDown 5 款任务型模型 12 月全免 + 新户 5000 万、七牛 conatus 每日 1 亿至 12/31、智谱 GLM-4.7-Flash / 4.6V-Flash 长期免费、G4 Hydrogen 在 AI Studio 免费。
+> ⚠️ 第三方口径：freellm.net **524+ / 31 家 / 242 verified**（12/17 目录，榜首 G4 Hydrogen 91、GLM 5.3 free 90、Kimi K3.1 Pro 88）；saibodan 核验 OR 473 条/13 `:free`/17 零价（与官方一致）；llmperks（12/16 22:44 UTC）OR 15 款 / Zen 10 / Nous 1 / UnoRouter 73；aiquota.de 482 站点、88.7% 可用性。第三方普遍滞后，一律回官方接口核。前瞻：12/17 Qoder Bot 止 · 12/18 百炼 DeepSeek 闲时扩围 · 12/20–21 鼓楼词元池 / 讯飞 10 亿 / 火山 M4 八折 · 12/24 GLM Flash 五折止 · 12/31 集中收口。
+
 ## 📰 今日摘要（2026-12-16）
 
 > 🆕 **OpenRouter 免费池 +2**：`scaledown/toolcall-fast:free` 与零价 `google/lyria-4` 上架，OR **469→473**、零价 **16→18**、`:free` **13→14**。Toolcall Fast 是 ScaleDown 约束解码模型的提速版：输入 **100K**、输出 90K，只返回工具调用、`content` 恒为 `null`（厂商报 BFCL v3 单工具 93%、无效输出 0%，实测约 45 tok/s、首字 3.1s），免费档 **20 次/分·50 次/天**；坑：不支持 `tool_choice:none`、stream 会 400 且「无法拒绝」，别当聊天模型用。Lyria 4 为 Google 音乐生成模型，OR token 零价、1M 上下文，但**官方 API 按次 $0.10/首**，token 零价 ≠ 生成免费。
