@@ -6,6 +6,14 @@
 
 每天自动搜集并整理可免费使用的国内外大模型信息，生成精美 HTML 报告。
 
+## 📰 今日摘要（2026-12-18）
+
+> 🎁 **电信星辰第二期 1 亿 Token 今日开领**：12/18–24 领取、31 天有效，限上海电信手机号；Xing4.1-Preview-Free、Xing4.0-29B-A4B-Free、TeleChat3-438B-A24B-Free 共享额度，最晚至 12/31。
+> ⏰ **Command Code 4 款免费，Crux Alpha 倒计时**：Crux Alpha（1M）免费至 12/22 00:00 UTC，Flint 1.1、Beam 1.0 Contributor、Glyph Cluster 仍在免费期；需 Go 及以上套餐，不是零门槛 API。
+> 📊 **三池免费席零波动**：OpenRouter **473→472**，零价 **17**、`:free` **13** 全平；Zen **132** / 免费 **11** 平；Nous **413→415**，免费仍仅 `upstage/solar-mini-4-5:free`。Mistral 5 Flash / Nano 今日上 OR + Nous，均为付费。
+> 💎 **量大在用**：七牛 Conatus Free 实名每日 1 亿 Token（单笔充值 >100 元升至 10 亿/日），12/31 23:59 止；Google AI Studio 的 Gemini 4 Hydrogen、3.8/3.6 Flash 有免费层；智谱 GLM-4.7-Flash / 4.6V-Flash 长期免费；ZCode 新户 5 天共 4000 万 Token。
+> ⚠️ **第三方与前瞻**：freellm.net **524+ / 31 家 / 244 verified**（12/18，G4 Hydrogen 91 榜首）；第三方普遍滞后，一律回官方核。12/20 硅基流动 Xing4.1 两折与火山 M4 八折止 · 12/21 千帆收官 · 12/22 Crux Alpha 免费止 · 12/24 GLM Flash 五折止 · 12/31 多活动集中收口。
+
 ## 📰 今日摘要（2026-12-17）
 
 > 🔻 **Muse Ember 免费窗收官，OR 免费席 −1**：昨日预告兑现——Meta Muse Ember 1.1 免费窗于太平洋 12/15 23:59（北京 12/16 15:59）关闭。OR 官方接口今日撤 `meta/muse-ember-1.1:free`、上付费版 `meta/muse-ember-1.1`（$0.07/$0.35），目录 **473 持平**但**零价 18→17**、`:free` **14→13**；Nous 同步 +付费版。现役 13 款 `:free`：GLM 5.3 / ~GLM latest / Flint Latest / Flint 1.1 / Toolcall / Toolcall Fast / LFM3-1.7B / Nemotron 四款 / Gemma 4 两款。⚠️ Zen 接口仍标 muse-ember 免费、文档页仍列已撤的 tidepool，第三方普遍滞后，以 OR 官方为准。
