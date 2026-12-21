@@ -6,6 +6,14 @@
 
 每天自动搜集并整理可免费使用的国内外大模型信息，生成精美 HTML 报告。
 
+## 📰 今日摘要（2026-12-21）
+
+> 🎁 **INTELLECT-4 免费空降 OpenRouter**：Prime Intellect 12/19 发布并 MIT 开源，284B 总参 / 13B 激活 MoE，基于 DeepSeek-V4-Flash-Base 后训练，原生递归语言模型（在持久内核写 Python、自我压缩上下文、委派子智能体），1.05M 上下文 / 131K 输出，支持工具调用与结构化输出。免费档 `prime-intellect/intellect-4:free` 零价，另有付费版 $0.10/$0.40；官方多基准均分 54.3%、Terminal-Bench 2.1 81.0。注意免费档记录执行轨迹用于训练 4.1。
+> 🧠 **Gemini Helium GA，免费层可用**：Google 12/18 发布 Helium（Hydrogen 继任者），1M 上下文、五档思考、全模态；官方 changelog 明示 AI Studio 与 API 的 free / paid 两档均可用，付费 $1.50/$7.50 持平。默认推理得分追平 Hydrogen 最高档、输出 token 减 40%+。OR / Zen / Nous 同日上架付费档；freellm.net 榜首 94 分。
+> 📊 **三池免费微增**：OpenRouter **472→479**，零价 **17→18**、`:free` **13→14**（唯一免费新增 INTELLECT-4:free）；Zen **132→144**，免费席 **11** 平（+12 全付费）；Nous **415→421**，免费仍仅 `upstage/solar-mini-4-5:free`。OR 价格线 30 笔，gpt-oss-120b 双降 59%/53%、glm-5.3-flash 降 43%，反向 DS v4-pro-0813 输入翻倍。
+> 💎 **量大在用**：Google AI Studio 的 Gemini Helium / Hydrogen / 3.8 Flash 有免费层；七牛 Conatus Free 实名每日 1 亿 Token（>100 元充值升 10 亿/日）至 12/31；智谱 GLM-4.7-Flash / 4.6V-Flash 长期免费、ZCode 新户 5 天 4000 万；硅基流动 9B 及以下永久免费 + 16 元券；InferX DS V4.1 Flash-1017 单价归零（限时）。
+> ⚠️ **第三方与前瞻**：freellm.net **526+ / 31 家 / 246 verified**（12/20，Gemini Helium 94 榜首）；第三方普遍滞后，一律回官方核。12/21 千帆双十二收官 · 12/22 00:00 UTC Command Crux Alpha 免费止 · 12/24 GLM Flash 五折止 · 12/31 多活动集中收口。
+
 ## 📰 今日摘要（2026-12-18）
 
 > 🎁 **电信星辰第二期 1 亿 Token 今日开领**：12/18–24 领取、31 天有效，限上海电信手机号；Xing4.1-Preview-Free、Xing4.0-29B-A4B-Free、TeleChat3-438B-A24B-Free 共享额度，最晚至 12/31。
