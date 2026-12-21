@@ -1,6 +1,6 @@
 # 免费大模型日报 · 2026-12-21
 
-> 09:42 快照 · 数据来自官方接口与官方页面 · 免费池日内会波动
+> 13:10 快照 · 数据来自官方接口与官方页面 · 免费池日内会波动
 
 ## 今日值得看
 
@@ -11,13 +11,19 @@
 
 | 通道 | 总量变化 | 免费席 |
 |---|---|---|
-| OpenRouter | 472 → 479 | 零价 17 → 18 / `:free` 13 → 14 |
+| OpenRouter | 472 → 480 | 零价 17 → 18 / `:free` 13 → 14 |
 | OpenCode Zen | 132 → 144 | 免费席 11 持平 |
-| Nous Portal | 415 → 421 | `:free` 1 持平 |
+| Nous Portal | 415 → 422 | `:free` 1 持平 |
 
-- OR 唯一免费新增 INTELLECT-4:free；其余新增 gemini-helium 系、muse-glimmer-1.5、kimi-k3 `:tee`、nex-ic 均付费，撤 glm-4.5 系。现役 14 款 `:free`：INTELLECT-4 / GLM 5.3 / Flint 1.1 / Nemotron 四款 / Gemma 4 两款 / Toolcall / Toolcall Fast / LFM3-1.7B / 两个 latest 别名。50 次/天，充值 $10 后 1000 次/天。
+- OR 唯一免费新增 INTELLECT-4:free；午间仅新增付费 `inkling-2-small:tee`，免费席零进出。现役 14 款 `:free`：INTELLECT-4 / GLM 5.3 / Flint 1.1 / Nemotron 四款 / Gemma 4 两款 / Toolcall / Toolcall Fast / LFM3-1.7B / 两个 latest 别名。50 次/天，充值 $10 后 1000 次/天。午间 DS v4-pro-0813 输入/输出均减半，V4.1 Flash 1214 输出降约 42%。
 - Zen 新增 12 款全付费，无退场；免费席仍 DeepSeek V4.1 Flash、Flint 1.1、Hy4 Flash、MiMo、Nemotron Lightning / Super VL、Big Pickle 等，仅客户端内可用。
 - Nous 新增 gemini-helium / intellect-4 / muse-glimmer-1.5 等全付费；免费仍仅 `upstage/solar-mini-4-5:free`。
+
+## 其他免费渠道
+
+- **Kilo Gateway**：12 款免费，含 INTELLECT-4、Nemotron 3 Ultra / 3.5 Super VL / Lightning、Flint 1.1、Toolcall / Fast、Glyph Cluster；支持匿名调用，**200 次/小时/IP**。免费路由可能记录或训练数据，勿发敏感内容。
+- **UnoRouter**：116 个 `:free` 端点（含聊天/图/音/嵌入），代表为 GPT-6（1.1M）、DeepSeek V4.1 Flash、Gemini 3.6 Flash、GLM 5.3 Flash（均 1M）、Claude Haiku 5.5（20K）；**每账号每免费模型 1 次/分**。第三方中转、池子高频换血，敏感数据勿发。
+- **Command Code 口径修正**：4 款零 token 价模型，但官方 Provider API 需 GOAT/Pro/Max 或按量 credits；Go 仅限 Command Code 客户端、无 API 权限。
 
 ## 免费额度
 
@@ -28,7 +34,7 @@
 
 ## 第三方口径
 
-- freellm.net：526+ / 31 家 / 246 verified（12/20 目录）；榜首 Gemini Helium 94、GLM 5.3 Free 90、G4 Hydrogen 90。
+- freellm.net：526+ / 31 家 / 246 verified（12/21 目录）；榜首 Gemini Helium 94、GLM 5.3 Free 90、G4 Hydrogen 90。
 - 第三方目录可能滞后或误标，仅作发现线索，额度一律回官方核。
 
 ## 前瞻
