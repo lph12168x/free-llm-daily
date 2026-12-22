@@ -6,6 +6,14 @@
 
 每天自动搜集并整理可免费使用的国内外大模型信息，生成精美 HTML 报告。
 
+## 📰 今日摘要（2026-12-22）
+
+> 🧠 **Claude 免费版默认升级 Sonnet 5.6**：Anthropic 12/21 发布 Opus 5.6 / Sonnet 5.6，官方明确 claude.ai 免费计划默认提供 Sonnet 5.6；两款 API 分别 $4/$20、$2/$10，并非免费 API。Sonnet 5.6 Terminal-Bench 4.1 达 67.9%。
+> 📊 **三池免费席零进出**：OpenRouter **480→488**，零价 **18** / `:free` **14**；Zen **144→146**，免费 **11**；Nous **422→429**，`:free` **1**。新增 Claude 5.6、GPT-6.2 Cyber、SubQ Savant 1.5 与 `:tee` 端点均付费。
+> 🆓 **其他免费渠道**：Kilo Gateway **15 款免费**（INTELLECT-4、Nemotron、Flint、Toolcall 等），匿名 **200 次/小时/IP**；UnoRouter **116 个 `:free` 端点**（沿 12/21 实时快照），每账号每模型 **1 次/分**。
+> 💎 **量大在用**：Google AI Studio 的 Gemini Helium / 4 Hydrogen / 3.8 Flash 有免费层；七牛 Conatus 实名每日 **1 亿 Token**，充值 >100 元升 10 亿/日，12/31 止；智谱 GLM-4.7-Flash / 4.6V-Flash 长期免费。
+> ⏰ **今日关窗**：Command Code Crux Alpha 于 **12/22 00:00 UTC（北京 08:00）** 结束免费，余 Flint 1.1 / Beam Contributor / Glyph Cluster；Provider API 需 GOAT+ 或 credits。freellm.net **526+ / 31 家 / 246 verified**（12/22），Gemini Helium 94 榜首。
+
 ## 📰 今日摘要（2026-12-21）
 
 > 🎁 **INTELLECT-4 免费空降 OpenRouter**：Prime Intellect 12/19 发布并 MIT 开源，284B 总参 / 13B 激活 MoE，基于 DeepSeek-V4-Flash-Base 后训练，原生递归语言模型（在持久内核写 Python、自我压缩上下文、委派子智能体），1.05M 上下文 / 131K 输出，支持工具调用与结构化输出。免费档 `prime-intellect/intellect-4:free` 零价，另有付费版 $0.10/$0.40；官方多基准均分 54.3%、Terminal-Bench 2.1 81.0。注意免费档记录执行轨迹用于训练 4.1。
