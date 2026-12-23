@@ -6,6 +6,13 @@
 
 每天自动搜集并整理可免费使用的国内外大模型信息，生成精美 HTML 报告。
 
+## 📰 今日摘要（2026-12-23）
+
+> 🆕 **四家新免费源实测**：Inferaft 免绑卡、每日 **500 万 Token** 跑 `deepseek-v4.1-flash`（5h ≤200 万、2 并发，至 2027/3/30）；cheapllm.shop 的 `qwen4-35b-a3b` 免费、1M/图文、无每小时上限（其 DeepSeek 两款已转付费）；Plugsky 免费档 2 款、每日 100 次/5 万 Token；Hanzo AI 免费额度口径冲突，以控制台为准。均为中转池，禁发敏感数据。
+> 📊 **三池 + Kilo 清点**：OpenRouter **488 平**，零价 **18** / `:free` **14**；OpenCode Zen **146 平**，免费 **11**；Nous **429→430**，`:free` **1**；Kilo **478 / 15 免费**。OR 与 Kilo 同步一进一出：`scaledown/toolcall-fast:free` 退出、`particle-ai/particle-1:free` 回归；新增 Claude 5.6 与 Gemini Nano Banana 3 的 `:batch` 均付费。
+> 💎 **量大在用**：七牛 Conatus 实名每日 **1 亿 Token**（12/31 止）；Google AI Studio Gemini Helium / 4 Hydrogen / 3.8 Flash 免费层；智谱 GLM-4.7-Flash / 4.6V-Flash 长期免费；Command Code 现役 3 款免费（Glyph Cluster / Flint 1.1 / Beam Contributor，各 1000 次/日）。
+> ⏰ **临期**：Inception Mercury API **12/28 关停**，每 Key 1 亿免费 Token 须先用完；12/24 GLM-5.3-Flash 套餐消耗减半、OR FLUX 3.1 Video 五折止；12/31 七牛 / TokenHub / SCNet / Zen 折扣集中收官；OR 标 `z-ai/glm-5.3:free` 于 **2027/1/7** 下架。freellm.net **525+ / 31 家 / 245 verified**（12/23，Gemini Helium 94 榜首）。
+
 ## 📰 今日摘要（2026-12-22）
 
 > 🧠 **Claude 免费版默认升级 Sonnet 5.6**：Anthropic 12/21 发布 Opus 5.6 / Sonnet 5.6，官方明确 claude.ai 免费计划默认提供 Sonnet 5.6；两款 API 分别 $4/$20、$2/$10，并非免费 API。Sonnet 5.6 Terminal-Bench 4.1 达 67.9%。
