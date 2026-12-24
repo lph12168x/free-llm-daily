@@ -6,6 +6,13 @@
 
 每天自动搜集并整理可免费使用的国内外大模型信息，生成精美 HTML 报告。
 
+## 📰 今日摘要（2026-12-24）
+
+> 🆕 **腾讯 Hy4.1 Flash 正式发布并开源**：较 Hy4 Flash 速度提升 25%、总 Token 消耗减少 30% 以上，OSWorld 2.1 达 74.9%（+6.8 个百分点）；API 输入 ¥0.5、输出 ¥2、缓存 ¥0.02/百万 Token 不变，WorkBuddy 限免至 2027/1/31。OpenRouter / Zen / Nous / Kilo 新增均为付费档，不计免费池。
+> 📊 **三池 + Kilo 清点**：OpenRouter **488→490**，零价 **18** / `:free` **14** 均持平；OpenCode Zen **146→145**，免费 **11→10**（撤 `subq-savant-1.4-free`）；Nous **430→432**，`:free` **1** 持平；Kilo **478→480**，`isFree` **15** 持平。OR 15 笔调价：Hy4 Flash 约腰斩、DS V4.1 Flash 1214 输入 $0.034→$0.020 / 输出 $0.46→$0.10、Inkling-2-Mini 双降约 59%；Kimi Pro 输入涨、输出降。
+> 💎 **量大在用**：七牛 Conatus 实名每日 **1 亿 Token**（12/31 23:59 止）；腾讯云 TokenHub 语言与多模态模型各 100 万 Token、领取后 1 年有效（12/31 止）；Google AI Studio Gemini Helium / 4 Hydrogen / 3.8 / 3.6 Flash 有免费档；智谱 GLM-4.7-Flash / 4.6V-Flash 长期免费。
+> ⏰ **更正与临期**：Command Code 官方定价页显示 **Crux Alpha 免费至 2027-01-05 00:00 UTC**，更正上期“12/22 已止”的结论，现役免费 4 款。Inception Mercury API **12/28 关停**，每 Key 1 亿免费 Token 须提前用完并导出日志/账单。freellm.net **522+ / 31 家 / 245 verified**（12/23，Gemini Helium 94 榜首）。
+
 ## 📰 今日摘要（2026-12-23）
 
 > 🆕 **四家新免费源实测**：Inferaft 免绑卡、每日 **500 万 Token** 跑 `deepseek-v4.1-flash`（5h ≤200 万、2 并发，至 2027/3/30）；cheapllm.shop 的 `qwen4-35b-a3b` 免费、1M/图文、无每小时上限（其 DeepSeek 两款已转付费）；Plugsky 免费档 2 款、每日 100 次/5 万 Token；Hanzo AI 免费额度口径冲突，以控制台为准。均为中转池，禁发敏感数据。
