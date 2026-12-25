@@ -6,6 +6,13 @@
 
 每天自动搜集并整理可免费使用的国内外大模型信息，生成精美 HTML 报告。
 
+## 📰 今日摘要（2026-12-25）
+
+> ⏰ **今日两窗**：TRAE 中国版 Kimi-K3.2-Flash（1M、原生图片/视频输入）**新用户限免今晚 23:59 止**，仅客户端内置、非独立 API 额度；Claude 老订阅的一次免费额度重置须**北京 15:59 前**在 Settings → Usage 手动启用，假期用量减半计入（≈2 倍）至 2027/1/4 08:00、不含 API。
+> 📊 **四池免费席全平**：OpenRouter **490→489**、零价 **18** / `:free` **14** 持平；OpenCode Zen **145** / 免费 **10**；Nous **432→430**、`:free` **1**；Kilo **480→479**、`isFree` **15**。收缩均为付费档（OR 撤 `thinkingmachines/inkling-small`、Nous 再撤 `qwen3-30b-a3b-instruct-2507`、Kilo 撤 `kimi-k2.7-code-highspeed`）。OR 12 笔调价：GLM 5.3 输入 −83%、Gemma 4 31B 双降约 65% / 71%；DS V4 Pro 0813 与 ~DS Pro Latest 双双翻倍。
+> 💎 **新收录与量大在用**：OpenFence 4 款零价（DeepSeek-V4.1-Flash-1214-Free 至 **2027/1/31**，须 `stream:true` 且无套餐账号需 ≥$1 余额不扣）；AMD Radeon Cloud Token Factory 中国站约 14 款免费不扣 credits（12/25 将 Inkling-2-Mini 标 retired）；七牛 Conatus 实名每日 **1 亿 Token**（12/31 止）；腾讯云 TokenHub 各 100 万 / 1 年（12/31 领取止）；Google AI Studio Gemini Helium 等免费档；智谱 GLM-4.7-Flash 长期免费。
+> 🗓️ **临期与避坑**：**12/28** Inception Mercury API 关停，1 亿免费 Token 须用完；**12/31** 七牛、TokenHub、ScaleDown、OpenFence 三款、硅基流动 16 元券集中收口。freellm.net **524+ / 31 家 / 247 verified**（12/24 目录，Gemini Helium 94 榜首）；gravity.fast 12/25 核验 OR 12 款免费文本模型、11 家有免费档、7 家无免费档（GitHub Models 已退役）。
+
 ## 📰 今日摘要（2026-12-24）
 
 > 🆕 **腾讯 Hy4.1 Flash 正式发布并开源**：较 Hy4 Flash 速度提升 25%、总 Token 消耗减少 30% 以上，OSWorld 2.1 达 74.9%（+6.8 个百分点）；API 输入 ¥0.5、输出 ¥2、缓存 ¥0.02/百万 Token 不变，WorkBuddy 限免至 2027/1/31。OpenRouter / Zen / Nous / Kilo 新增均为付费档，不计免费池。
