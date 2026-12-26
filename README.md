@@ -6,6 +6,13 @@
 
 每天自动搜集并整理可免费使用的国内外大模型信息，生成精美 HTML 报告。
 
+## 📰 今日摘要（2026-12-26）
+
+> 🎁 **量大新羊毛**：智谱 ZCode 圣诞礼包每账号 **1 亿 GLM-5.4 Token**，分两轮发放（首轮 12/25 21:00 已开、**第二轮 12/27 00:00**），限 ZCode 客户端 Start Plan 使用至 **12/28 09:00**，每账号每设备限领一次。Command Code 官方定价页将 `crux-alpha:free` **免费延至 1/5 00:00 UTC**，与 glyph-cluster / flint-v1.1 / beam-contributor 各 1000 次/日。
+> 📊 **四池免费席全平**：OpenRouter **489→491**、零价 **18** / `:free` **14** 持平；OpenCode Zen **145** / 免费 **10**；Nous **430→432**、`:free` **1**；Kilo **479→481**、`isFree` **15**。新增均为付费档（`moonshotai/kimi-k3.2-flash` $0.30/$1.20、1M 图文视频与 `tencent/hy4.1-flash:tee` 三池同日上架）。OR 9 笔调价：DS V4.1 Flash 双降 62% / 59%、1017 输入 −54%，DS V4.1 Flash 1214 输入 +54% / 输出 −52%、Qwen3.5-397B 双涨 11% / 20%。
+> ⏰ **今日截止 & 口径更正**：WorkBuddy 国际版客户端 Kimi-K3.2-Flash **0 积分今日截止**（TRAE 中国版新户限免已于 12/26 00:00 结束）。**更正上期**：OpenFence 官方免费页现仅 **2 款**——`DeepSeek-V4.1-Flash-1214-Free`（至 2027/1/31）与 `Qwen4-35B-A3B-Uncensored-Free`（**12/31 止**），1017-Free 已于 12/22 结束；须 `stream:true` 且无套餐账号 ≥$1 余额（不扣），共享 30 RPM。
+> 💎 **量大在服与临期**：七牛 Conatus 实名每日 **1 亿 Token**（12/31 止）；腾讯云 TokenHub 各 **100 万 Token**（12/31 领取止）；Google AI Studio Gemini Helium 等免费档；智谱 GLM-4.7-Flash 长期免费；ScaleDown 5 款任务模型 12 月无限免费（12/31 止）。**12/28** Inception Mercury API 关停，1 亿免费 Token 须用完。freellm.net **530+ / 31 家 / 206 verified**（12/26 目录，Gemini Helium 94 榜首）；llmlatency 12/26 核 42 家 API：7 家永久免费层、16 家赠额、9 家无免费。
+
 ## 📰 今日摘要（2026-12-25）
 
 > ⏰ **今日两窗**：TRAE 中国版 Kimi-K3.2-Flash（1M、原生图片/视频输入）**新用户限免今晚 23:59 止**，仅客户端内置、非独立 API 额度；Claude 老订阅的一次免费额度重置须**北京 15:59 前**在 Settings → Usage 手动启用，假期用量减半计入（≈2 倍）至 2027/1/4 08:00、不含 API。
