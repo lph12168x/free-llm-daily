@@ -6,6 +6,13 @@
 
 每天自动搜集并整理可免费使用的国内外大模型信息，生成精美 HTML 报告。
 
+## 📰 今日摘要（2026-12-27）
+
+> 🎁 **今日主羊毛**：ZCode **1 亿 GLM-5.4 Token** 第二轮（12/27 00:00）已开；两轮共限领一次，12/28 09:00 失效，仅官方客户端 Start Plan 可用。Command Code 官方复核 `crux-alpha:free` 免费至 **1/5 00:00 UTC**，与 Flint / Beam / Glyph 各 1000 次/日。
+> 📊 **四池免费席全平**：OpenRouter **491→495**、零价 **18** / `:free` **14**；Zen **145** / 免费 **10**；Nous **432→437**、`:free` **1**；Kilo **481→485**、`isFree` **15**。新增 6 款 `:tee` 加密推理端点均付费，免费最强仍是 GLM 5.3、INTELLECT-4、Nemotron Ultra/Super VL。OR 13 笔调价，GLM-5.1 与 Gemma 4 31B 明显上涨。
+> ⏰ **临期**：**12/28** Inception Mercury API 关停并失去数据访问；**12/28 09:00** ZCode 礼包失效；**12/31** 七牛 Conatus 每日 1 亿、TokenHub 各 100 万、OpenFence Qwen4 截止。Google AI Studio 免费层不随 12/31 付费促销结束而取消。
+> 💎 **量大在服**：七牛实名每日 **1 亿 Token**（充值 &gt;100 元升至 10 亿/日）；TokenHub 语言/多模态各 **100 万、1 年有效**；Gemini Helium / 4 Hydrogen / 3.8 Flash 免费档；智谱 GLM-4.7-Flash 长期免费。freellm.net **527+ / 31 家 / 208 verified**（12/27）。
+
 ## 📰 今日摘要（2026-12-26）
 
 > 🎁 **量大新羊毛**：智谱 ZCode 圣诞礼包每账号 **1 亿 GLM-5.4 Token**，分两轮发放（首轮 12/25 21:00 已开、**第二轮 12/27 00:00**），限 ZCode 客户端 Start Plan 使用至 **12/28 09:00**，每账号每设备限领一次。Command Code 官方定价页将 `crux-alpha:free` **免费延至 1/5 00:00 UTC**，与 glyph-cluster / flint-v1.1 / beam-contributor 各 1000 次/日。
