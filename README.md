@@ -6,6 +6,13 @@
 
 每天自动搜集并整理可免费使用的国内外大模型信息，生成精美 HTML 报告。
 
+## 📰 今日摘要（2027-01-01）
+
+> 🎁 **元旦免费版图洗牌**：free-llm.com 1/1 新增 **4 家**——OpenCSG（8 款）、Adaption（9 款、25 RPM / 25 万 TPM）、TokenRouter（自托管 DS V4.1 Flash 1214 + Nemotron 3 Nano Omni 两款 $0）、UncensoredAI（7 款、$0.30 试用）；DropRouter 与 Runcrate 免费同日收口，前日 Inferaft 日额与 SuperToken 9 款亦已止。**七牛 Conatus** 实名 1 亿/日、单笔 >100 元升 10 亿/日，官方当前活动页延至 **1/31 23:59**（旧 12/31 口径冲突，以控制台为准）；硅基流动中国站 12/9 前旧 Key 今日统一失效，须换新 Key 用 9 款 $0。
+> 📊 **四池免费席全平**：OpenRouter **491→489** / 零价 **18** / `:free` **14**（+glm-5.4:tee、−3 付费；19 笔调价 11 降 8 涨，Qwen4-35B −67%/−58%，DS V4.1 Flash +160%/+146%）；Zen **144** / 接口零价 **10**（官方文档 12 款）；Nous **436→435** / `:free` **1**（Solar Mini 4.5 免费至 1/6）；Kilo **482** / `isFree` **14**。1/1 Gemini TTS 付费价翻倍，AI Studio 免费层不变。
+> 💎 **量大能用**：llmperks 1/1 前沿榜 43 款 / 9 家（Kimi K3.1 Pro 43.2、DS V4.1 Flash 1214 39.6 四家、GLM 5.3 31.6、MiniMax M3.1 Flash 29.1）；Command Code 仍 4 款免费各 1000 次/日（Crux Alpha 至 1/5 00:00 UTC）；Google AI Studio Hydrogen（AA 50.9）/ Helium（94 分）免费层、NVIDIA Build 21 款、Groq 20 万/天在服。
+> 📊 **第三方**：llmperks 1/1 **234 模型 / 309 端点**（17/18 家在线、7 天新增 17）；freellm.net **263+ / 31 家 / 206 verified**（12/28，Helium 94）。避坑：Zen 免费层仅 OpenCode 客户端内可用且不得提交机密数据；Inferaft / SuperToken / DropRouter / Runcrate 已收口。
+
 ## 📰 今日摘要（2026-12-31）
 
 > ⏰ **年末集中收口最后一天（今晚 23:59）**：七牛 Conatus 实名每日 **1 亿 Token**（单笔 >100 元升 10 亿/日）、智云上海星辰体验月**万亿共享池**、腾讯云 TokenHub 各 **100 万/1 年领取截止**（冻结 $10/$30）、ScaleDown 5 款全免、OpenFence Qwen4 免费同日截止；1/1 Gemini TTS 付费价翻倍但**免费层不变**。
