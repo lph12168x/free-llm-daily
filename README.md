@@ -6,6 +6,13 @@
 
 每天自动搜集并整理可免费使用的国内外大模型信息，生成精美 HTML 报告。
 
+## 📰 今日摘要（2027-01-02）
+
+> 🎁 **AI API 免费池 13→39 款**：`aiapi.network` 官方 `/free` 页现有 **39 款 `:free` 零价模型**（DS V4.1 Flash 1214、Qwen3-Coder-480B、MiniMax M2/M2.5、Gemma 4 31B、GLM-4.7-Flash、Hy4 flash、Gemini 3.5 Flash Lite、gpt-oss-120b），免卡、20 RPM/4 并发、≤16384 输出、10 万名额、全账户共享日预算，至 **1/31 23:59 UTC**。七牛 `qiniu/conatus-free` 官网 1/2 复核仍「活动进行中」，实名 **1 亿/日**、单笔 >100 元升 **10 亿/日**，至 **1/31 23:59**。Token FBI 1/2 巡检 70 渠道，新强调 MonkeyCode 3000 万/日永久、TeleAgent 6000 万/日、AMD Token Lab 10 款全免、天翼云息壤每模型 2500 万/2 周、点点 AI 20 RPM/50 万 TPM、微信云开发三期 10 亿+10 万张+14 亿视频（1/1–6/30）。
+> 📊 **四池免费席 3 平 1 增**：OpenRouter **489→490** / 零价 **18** / `:free` **14**（+付费 `river/river-1-base`；14 款调价 9 涨 5 降，**Gemini 3.8/3.7/3.6 Flash 含 batch 与 Mistral 5 Flash/Nano 全部翻倍**、Qwen3-Coder-30B +114%，DS V4.1 Flash −61.5%/−59.3%、GLM-5.1 −39%、Gemma 4 −25%~−45%，AI Studio 免费层不受影响）；Zen **144** / 接口零价 **10**（官方文档 12 款）；Nous **435** / `:free` **1**（Solar Mini 4.5 至 1/6）；Kilo **482→484** / `isFree` **14→15**（`nemotron-3-ultra-550b-a55b:free` 回归）。
+> 💎 **量大能用**：Command Code 官方页复核仍 4 款免费（Crux Alpha 至 1/5 00:00 UTC、Glyph Cluster、Flint 1.1、Beam 1.0 Contributor）；Google AI Studio Hydrogen（AA 50.9）/ Helium（94 分）免费层、NVIDIA Build 14–21 款、智谱 GLM-4.7-Flash 长期 $0 在服。llmperks 1/2 前沿榜：Hydrogen 50.9、Kimi K3.1 Pro 43.2、DS V4.1 Flash 1214 39.6、Muse Ember 1.1 37.4、GLM 5.3 31.6、Muse Glimmer 1.5 31.0 新进。
+> 📊 **第三方**：llmperks 1/2 **168 模型 / 212 端点**（16/18 家在线、7 天新增 17）；free-llm.com **107 家 / 610 模型**；freellm.net **494+ / 31 家 / 196 verified**（1/1，Helium 94）。避坑：墨点计划「5 亿 Token」是 10 墨点全用于缓存命中输入的理论上限；微信 10 亿仅限小程序；Zen 免费层仅 OpenCode 客户端内可用且不得提交机密数据。
+
 ## 📰 今日摘要（2027-01-01）
 
 > 🎁 **元旦免费版图洗牌**：free-llm.com 1/1 新增 **4 家**——OpenCSG（8 款）、Adaption（9 款、25 RPM / 25 万 TPM）、TokenRouter（自托管 DS V4.1 Flash 1214 + Nemotron 3 Nano Omni 两款 $0）、UncensoredAI（7 款、$0.30 试用）；DropRouter 与 Runcrate 免费同日收口，前日 Inferaft 日额与 SuperToken 9 款亦已止。**七牛 Conatus** 实名 1 亿/日、单笔 >100 元升 10 亿/日，官方当前活动页延至 **1/31 23:59**（旧 12/31 口径冲突，以控制台为准）；硅基流动中国站 12/9 前旧 Key 今日统一失效，须换新 Key 用 9 款 $0。
